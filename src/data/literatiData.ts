@@ -154,14 +154,14 @@ export const ONLINE_PRESENCE: OnlineInitiative[] = [
     source: 'Literati Report 2025-26',
     images: [
       {
-        src: '/images/deshaj-1.png',
+        src: 'images/deshaj-1.png',
         alt: 'Deshaj regional literature series graphic 1',
         caption: 'Deshaj — Celebrating regional authors, poets, and dialects across India',
         orientation: 'portrait',
         contain: true,
       },
       {
-        src: '/images/deshaj-2.jpg',
+        src: 'images/deshaj-2.jpg',
         alt: 'Deshaj regional literature series graphic 2',
         caption: 'Deshaj — Edition feature from Literati Report 2025-26',
         orientation: 'portrait',
@@ -179,14 +179,14 @@ export const ONLINE_PRESENCE: OnlineInitiative[] = [
     source: 'Both Reports',
     images: [
       {
-        src: '/images/wvr-1.png',
+        src: 'images/wvr-1.png',
         alt: 'Weekly Vital Read Instagram book review feature',
         caption: 'Weekly Vital Read (WVR) — Sunday feature on Instagram',
         orientation: 'portrait',
         contain: true,
       },
       {
-        src: '/images/wvr-2.png',
+        src: 'images/wvr-2.png',
         alt: 'Weekly Vital Read feature from LITFEST 2.0 report',
         caption: 'Weekly Vital Read (WVR) — 2026–27 Report Edition',
         orientation: 'portrait',
@@ -204,7 +204,7 @@ export const ONLINE_PRESENCE: OnlineInitiative[] = [
     source: 'Literati Report 2025-26',
     images: [
       {
-        src: '/images/campus-chronicles-1.jpg',
+        src: 'images/campus-chronicles-1.jpg',
         alt: 'Campus Chronicles monthly digital newspaper cover',
         caption: 'Campus Chronicles — First college monthly newspaper at NIT Raipur',
         orientation: 'portrait',
@@ -221,14 +221,14 @@ export const ONLINE_PRESENCE: OnlineInitiative[] = [
     source: 'Both Reports',
     images: [
       {
-        src: '/images/wotd-1.png',
+        src: 'images/wotd-1.png',
         alt: 'Word of the Day vocabulary and etymology post',
         caption: 'Word of the Day (WOTD) — Meaning, usage, and etymology',
         orientation: 'portrait',
         contain: true,
       },
       {
-        src: '/images/wotd-2.png',
+        src: 'images/wotd-2.png',
         alt: 'Word of the Day post from LITFEST 2.0 report',
         caption: 'Word of the Day (WOTD) — 2026–27 Report Edition',
         orientation: 'portrait',
@@ -245,21 +245,21 @@ export const ONLINE_PRESENCE: OnlineInitiative[] = [
     source: 'Both Reports',
     images: [
       {
-        src: '/images/festival-1.png',
+        src: 'images/festival-1.png',
         alt: 'Festival greeting with cultural and historical insight 1',
         caption: 'Festival Greetings with In-Depth Insight',
         orientation: 'portrait',
         contain: true,
       },
       {
-        src: '/images/festival-2.png',
+        src: 'images/festival-2.png',
         alt: 'Festival greeting with cultural and historical insight 2',
         caption: 'Festival Greetings — Cultural research edition',
         orientation: 'portrait',
         contain: true,
       },
       {
-        src: '/images/festival-3.png',
+        src: 'images/festival-3.png',
         alt: 'Festival greeting insight from LITFEST 2.0 report',
         caption: 'Festival Greetings — 2026–27 Report Edition',
         orientation: 'landscape',
@@ -276,14 +276,14 @@ export const ONLINE_PRESENCE: OnlineInitiative[] = [
     source: 'Both Reports',
     images: [
       {
-        src: '/images/reels-1.png',
+        src: 'images/reels-1.png',
         alt: 'Literati Instagram reel for LITFEST 26 promotion',
         caption: 'Instagram Reels — Teasers, speaker introductions, and BTS',
         orientation: 'portrait',
         contain: true,
       },
       {
-        src: '/images/reels-2.png',
+        src: 'images/reels-2.png',
         alt: 'Literati Instagram reel from LITFEST 2.0 report',
         caption: 'Reels for Engagement — 2026–27 Report Edition',
         orientation: 'portrait',
@@ -310,12 +310,12 @@ export const READERS_RENDEZVOUS_OVERVIEW = {
     'Readers’ Rendezvous is an initiative of Literati – the Literary Committee of NIT Raipur, created to cultivate a culture of reading and articulating thoughts. Meetings are organised once a month, usually on the 2nd Saturday on campus at Pi Chai. Students across semesters and branches discuss poems, articles, or novels over a cup of chai—ranging from young adult to true crime—with linguistic diversity encouraged across Hindi, English, Marathi, and Telugu.',
   coverImages: [
     {
-      src: '/images/rr-cover-2.jpg',
+      src: 'images/rr-cover-2.jpg',
       alt: 'Readers Rendezvous group gathering on campus',
       caption: 'Readers’ Rendezvous — Monthly reading circle at NIT Raipur',
     },
     {
-      src: '/images/rr-special-1.jpg',
+      src: 'images/rr-special-1.jpg',
       alt: 'Readers Rendezvous LitFest Special Edition gathering',
       caption: 'Readers’ Rendezvous — LitFest Special Edition (25 readers)',
       orientation: 'portrait' as const,
@@ -367,13 +367,13 @@ export const READERS_SESSIONS: ReadersSession[] = [
     ],
     images: [
       {
-        src: '/images/rr-special-1.jpg',
+        src: 'images/rr-special-1.jpg',
         alt: 'Readers Rendezvous LitFest Special Edition photo 1',
         caption: 'Readers’ Rendezvous — LitFest Special Edition',
         orientation: 'portrait',
       },
       {
-        src: '/images/rr-special-2.jpg',
+        src: 'images/rr-special-2.jpg',
         alt: 'Readers Rendezvous LitFest Special Edition photo 2',
         caption: 'Readers’ Rendezvous — LitFest Special Edition discussion',
         orientation: 'portrait',
@@ -449,8 +449,8 @@ export const READERS_SESSIONS: ReadersSession[] = [
       'Planned addition: Interpretation and Discussion of poems/passages exploring figures of speech and themes.',
     ],
     images: [
-      { src: '/images/rr-s6-1.jpeg', alt: 'Readers Rendezvous Session 6 photo 1', caption: 'Session 6 — 8th November 2025' },
-      { src: '/images/rr-s6-2.jpeg', alt: 'Readers Rendezvous Session 6 photo 2', caption: 'Session 6 — Group deliberation at Pi Chai' },
+      { src: 'images/rr-s6-1.jpeg', alt: 'Readers Rendezvous Session 6 photo 1', caption: 'Session 6 — 8th November 2025' },
+      { src: 'images/rr-s6-2.jpeg', alt: 'Readers Rendezvous Session 6 photo 2', caption: 'Session 6 — Group deliberation at Pi Chai' },
     ],
     source: 'Literati Report 2025-26',
   },
@@ -490,8 +490,8 @@ export const READERS_SESSIONS: ReadersSession[] = [
       },
     ],
     images: [
-      { src: '/images/rr-s5-1.png', alt: 'Readers Rendezvous Session 5 photo 1', caption: 'Session 5 — 11th October 2025' },
-      { src: '/images/rr-s5-2.png', alt: 'Readers Rendezvous Session 5 photo 2', caption: 'Session 5 — Discussion at Pi Chai' },
+      { src: 'images/rr-s5-1.png', alt: 'Readers Rendezvous Session 5 photo 1', caption: 'Session 5 — 11th October 2025' },
+      { src: 'images/rr-s5-2.png', alt: 'Readers Rendezvous Session 5 photo 2', caption: 'Session 5 — Discussion at Pi Chai' },
     ],
     source: 'Literati Report 2025-26',
   },
@@ -531,8 +531,8 @@ export const READERS_SESSIONS: ReadersSession[] = [
       'Norwegian Wood — Haruki Murakami',
     ],
     images: [
-      { src: '/images/rr-s4-1.jpeg', alt: 'Readers Rendezvous Session 4 photo 1', caption: 'Session 4 — 2nd August 2025' },
-      { src: '/images/rr-s4-2.jpeg', alt: 'Readers Rendezvous Session 4 photo 2', caption: 'Session 4 — Pi Chai, NIT Raipur' },
+      { src: 'images/rr-s4-1.jpeg', alt: 'Readers Rendezvous Session 4 photo 1', caption: 'Session 4 — 2nd August 2025' },
+      { src: 'images/rr-s4-2.jpeg', alt: 'Readers Rendezvous Session 4 photo 2', caption: 'Session 4 — Pi Chai, NIT Raipur' },
     ],
     source: 'Literati Report 2025-26',
   },
@@ -554,10 +554,10 @@ export const MINI_EVENTS: MiniEventItem[] = [
         societalImpact:
           'Strengthened the culture of giving and educational equity through literature.',
         images: [
-          { src: '/images/book-donation-1.png', alt: 'Book Donation Drive poster or photo 1', caption: 'Book Donation Drive — April 2025' },
-          { src: '/images/book-donation-2.png', alt: 'Book Donation Drive photo 2', caption: 'Collaboration with Swell Community, Amazon Books & NBT' },
-          { src: '/images/book-donation-3.jpg', alt: 'Book Donation Drive photo 3', caption: 'Book collection initiative', orientation: 'portrait', contain: true },
-          { src: '/images/book-donation-4.jpg', alt: 'Book Donation Drive photo 4', caption: 'Book donation highlight', orientation: 'portrait', contain: true },
+          { src: 'images/book-donation-1.png', alt: 'Book Donation Drive poster or photo 1', caption: 'Book Donation Drive — April 2025' },
+          { src: 'images/book-donation-2.png', alt: 'Book Donation Drive photo 2', caption: 'Collaboration with Swell Community, Amazon Books & NBT' },
+          { src: 'images/book-donation-3.jpg', alt: 'Book Donation Drive photo 3', caption: 'Book collection initiative', orientation: 'portrait', contain: true },
+          { src: 'images/book-donation-4.jpg', alt: 'Book Donation Drive photo 4', caption: 'Book donation highlight', orientation: 'portrait', contain: true },
         ],
         source: 'Literati Report 2025-26',
       },
@@ -576,8 +576,8 @@ export const MINI_EVENTS: MiniEventItem[] = [
         studentImpact:
           'Offered a fresh, interdisciplinary perspective connecting literature with entrepreneurship, ethics, and innovation.',
         images: [
-          { src: '/images/author-interaction-1.png', alt: 'Author Interaction with Dr. Anshul Gupta graphic', caption: 'Author Interaction — Dr. Anshul Gupta (17 May 2025)', contain: true },
-          { src: '/images/author-interaction-2.png', alt: 'Author Interaction live session screenshot', caption: 'Session exploring corporate spirituality & leadership' },
+          { src: 'images/author-interaction-1.png', alt: 'Author Interaction with Dr. Anshul Gupta graphic', caption: 'Author Interaction — Dr. Anshul Gupta (17 May 2025)', contain: true },
+          { src: 'images/author-interaction-2.png', alt: 'Author Interaction live session screenshot', caption: 'Session exploring corporate spirituality & leadership' },
         ],
         source: 'Literati Report 2025-26',
       },
@@ -605,8 +605,8 @@ export const MINI_EVENTS: MiniEventItem[] = [
         summary:
           'Held as part of the nationwide observance of Vigilance Awareness Week, aligned with the Central Vigilance Commission’s directive to promote values of integrity, transparency, and accountability within academic institutions. Pens and paper were provided as participation tokens, a token of appreciation was presented by Head Coordinator Eshwar to Dr. Vijay Babu, and refreshments were distributed.',
         images: [
-          { src: '/images/essay-vigilance-2026-1.jpg', alt: 'Vigilance Awareness Essay Writing 2026 photo 1', caption: 'Vigilance Awareness — 27th Oct 2026', orientation: 'portrait', contain: true },
-          { src: '/images/essay-vigilance-2026-2.jpg', alt: 'Vigilance Awareness Essay Writing 2026 photo 2', caption: 'Probity for Prosperity — IT Classroom 1', orientation: 'portrait', contain: true },
+          { src: 'images/essay-vigilance-2026-1.jpg', alt: 'Vigilance Awareness Essay Writing 2026 photo 1', caption: 'Vigilance Awareness — 27th Oct 2026', orientation: 'portrait', contain: true },
+          { src: 'images/essay-vigilance-2026-2.jpg', alt: 'Vigilance Awareness Essay Writing 2026 photo 2', caption: 'Probity for Prosperity — IT Classroom 1', orientation: 'portrait', contain: true },
         ],
         source: 'LITFEST 2.0 REPORT',
       },
@@ -620,7 +620,7 @@ export const MINI_EVENTS: MiniEventItem[] = [
         summary:
           'Encouraged students to express their thoughts on the importance of cleanliness and its role in building a healthier, more sustainable, and prosperous society—covering responsible waste management, environmental conservation, and individual contributions towards a cleaner India.',
         images: [
-          { src: '/images/essay-swachhta-2026.png', alt: 'Swachhta Se Samriddhi Essay Writing 2026', caption: 'Swachhta Se Samriddhi — 30th Sep 2026', contain: true },
+          { src: 'images/essay-swachhta-2026.png', alt: 'Swachhta Se Samriddhi Essay Writing 2026', caption: 'Swachhta Se Samriddhi — 30th Sep 2026', contain: true },
         ],
         source: 'LITFEST 2.0 REPORT',
       },
@@ -635,8 +635,8 @@ export const MINI_EVENTS: MiniEventItem[] = [
           'Held as part of Vigilance Awareness Week. Writing ran from 4:00 PM to 5:10 PM (extended to 5:20 PM for a few). A consolation prize was presented to Ayushi Tiwari by Dr. Vijay Babu, and Head Coordinator Ayush presented a token of appreciation to Dr. Vijay Babu.',
         winners: [{ position: 'Consolation Prize', name: 'Ayushi Tiwari' }],
         images: [
-          { src: '/images/essay-vigilance-2025-1.jpeg', alt: 'Vigilance Awareness Essay Writing 2025 photo 1', caption: 'Vigilance Awareness — 29th Oct 2025' },
-          { src: '/images/essay-vigilance-2025-2.jpeg', alt: 'Vigilance Awareness Essay Writing 2025 photo 2', caption: 'Participants & faculty at IT Classroom 1' },
+          { src: 'images/essay-vigilance-2025-1.jpeg', alt: 'Vigilance Awareness Essay Writing 2025 photo 1', caption: 'Vigilance Awareness — 29th Oct 2025' },
+          { src: 'images/essay-vigilance-2025-2.jpeg', alt: 'Vigilance Awareness Essay Writing 2025 photo 2', caption: 'Participants & faculty at IT Classroom 1' },
         ],
         source: 'Literati Report 2025-26',
       },
@@ -650,8 +650,8 @@ export const MINI_EVENTS: MiniEventItem[] = [
         summary:
           'Essay writing commenced at 12:00 PM and concluded at 1:10 PM (extended to 1:15 PM). Dr. Tirath Prasad Sahu delivered an inspiring address. Awards and certificates for the Independence Day Painting Competition winners were also presented by Dr. Sudhakar Pandey.',
         images: [
-          { src: '/images/essay-swachhta-2025-1.jpeg', alt: 'Swachhta hi Seva Essay Writing 2025 photo 1', caption: 'Swachhta hi Seva — 22nd Sep 2025' },
-          { src: '/images/essay-swachhta-2025-2.jpeg', alt: 'Swachhta hi Seva Essay Writing 2025 photo 2', caption: 'Faculty felicitation & award distribution' },
+          { src: 'images/essay-swachhta-2025-1.jpeg', alt: 'Swachhta hi Seva Essay Writing 2025 photo 1', caption: 'Swachhta hi Seva — 22nd Sep 2025' },
+          { src: 'images/essay-swachhta-2025-2.jpeg', alt: 'Swachhta hi Seva Essay Writing 2025 photo 2', caption: 'Faculty felicitation & award distribution' },
         ],
         source: 'Literati Report 2025-26',
       },
@@ -673,7 +673,7 @@ export const MINI_EVENTS: MiniEventItem[] = [
           'Participants were provided with painting equipment and sheets of paper as participation tokens. Painting began at 4:45 PM and halted at 5:40 PM (with an extension until 5:45 PM). First, second, and third place awards and certificates were later presented during the Swachhta hi Seva event on 22 September 2025.',
         winnersNote: 'Winner names: Data unavailable in report.',
         images: [
-          { src: '/images/painting-1.jpeg', alt: 'Painting Competition Har Ghar Tiranga 2025', caption: 'Painting Competition — 14th August 2025 (33 participants)' },
+          { src: 'images/painting-1.jpeg', alt: 'Painting Competition Har Ghar Tiranga 2025', caption: 'Painting Competition — 14th August 2025 (33 participants)' },
         ],
         source: 'Literati Report 2025-26',
       },
@@ -700,9 +700,9 @@ export const MINI_EVENTS: MiniEventItem[] = [
         studentImpact: 'Strengthened vocabulary and linguistic confidence, sharpening articulation skills crucial for placements and public speaking.',
         societalImpact: 'Encouraged language appreciation and academic competitiveness within a healthy peer environment.',
         images: [
-          { src: '/images/spellbee-3-2.jpg', alt: 'Spell Bee 3.0 photo 1', caption: 'Spell Bee 3.0 — Hira Hall, NIT Raipur', orientation: 'portrait', contain: true },
-          { src: '/images/spellbee-3-3.jpg', alt: 'Spell Bee 3.0 photo 2', caption: 'Spell Bee 3.0 — Event moments', orientation: 'portrait', contain: true },
-          { src: '/images/spellbee-3-1.png', alt: 'Spell Bee 3.0 graphic', caption: 'Spell Bee 3.0 — Report image', contain: true },
+          { src: 'images/spellbee-3-2.jpg', alt: 'Spell Bee 3.0 photo 1', caption: 'Spell Bee 3.0 — Hira Hall, NIT Raipur', orientation: 'portrait', contain: true },
+          { src: 'images/spellbee-3-3.jpg', alt: 'Spell Bee 3.0 photo 2', caption: 'Spell Bee 3.0 — Event moments', orientation: 'portrait', contain: true },
+          { src: 'images/spellbee-3-1.png', alt: 'Spell Bee 3.0 graphic', caption: 'Spell Bee 3.0 — Report image', contain: true },
         ],
         source: 'LITFEST 2.0 REPORT',
       },
@@ -718,10 +718,10 @@ export const MINI_EVENTS: MiniEventItem[] = [
         studentImpact: 'Strengthened vocabulary and linguistic confidence, sharpening articulation skills crucial for placements and public speaking.',
         societalImpact: 'Encouraged language appreciation and academic competitiveness within a healthy peer environment.',
         images: [
-          { src: '/images/spellbee-2-1.png', alt: 'Spell Bee 2.0 photo 1', caption: 'Spell Bee 2.0 — 6th November 2025' },
-          { src: '/images/spellbee-2-2.png', alt: 'Spell Bee 2.0 photo 2', caption: 'Round sessions at Hira Hall' },
-          { src: '/images/spellbee-2-3.png', alt: 'Spell Bee 2.0 photo 3', caption: 'Audience & speaker engagement' },
-          { src: '/images/spellbee-2-4.png', alt: 'Spell Bee 2.0 photo 4', caption: 'Prize distribution' },
+          { src: 'images/spellbee-2-1.png', alt: 'Spell Bee 2.0 photo 1', caption: 'Spell Bee 2.0 — 6th November 2025' },
+          { src: 'images/spellbee-2-2.png', alt: 'Spell Bee 2.0 photo 2', caption: 'Round sessions at Hira Hall' },
+          { src: 'images/spellbee-2-3.png', alt: 'Spell Bee 2.0 photo 3', caption: 'Audience & speaker engagement' },
+          { src: 'images/spellbee-2-4.png', alt: 'Spell Bee 2.0 photo 4', caption: 'Prize distribution' },
         ],
         source: 'Literati Report 2025-26',
       },
@@ -774,7 +774,7 @@ export const EXTRA_MINI_EVENT: MiniEventItem = {
       studentImpact: 'Developed critical thinking, analytical reasoning, and professional editorial reviewing skills.',
       societalImpact: 'Fostered a culture of responsible reading and strengthened ties with the publishing ecosystem.',
       images: [
-        { src: '/images/izmirli-1.jpeg', alt: 'Izmirli pre-launch critical review graphic', caption: 'Izmirli — Pre-Launch Critical Review (7 June 2025)', orientation: 'portrait', contain: true },
+        { src: 'images/izmirli-1.jpeg', alt: 'Izmirli pre-launch critical review graphic', caption: 'Izmirli — Pre-Launch Critical Review (7 June 2025)', orientation: 'portrait', contain: true },
       ],
       source: 'Literati Report 2025-26',
     },
@@ -790,7 +790,7 @@ export const LITFEST_META = {
     dignitaries:
       'Dr. N. V. Ramana Rao (Director, Chief Guest), Dr. Samir Bajpai (Head, CDC), Dr. Manoj Chopkar (Dean Student Welfare), Dr. Sanjay Kumar (PIC, Literati), Dr. Y. Vijay Babu & Dr. Chetna Sharma Rajput (Faculty In-Charges).',
     inaugurationImg: {
-      src: '/images/litfest2-inauguration.jpg',
+      src: 'images/litfest2-inauguration.jpg',
       alt: 'LITFEST 2.0 Blue Pulse inauguration ceremony at Hira Auditorium',
       caption: 'LITFEST 2.0 “Blue Pulse” Inauguration — 29th October 2026',
       orientation: 'portrait' as const,
@@ -806,7 +806,7 @@ export const LITFEST_META = {
     dignitaries:
       'Dr. N. V. Ramana Rao (Director, Chief Guest), Dr. Shoeb Khan (Consultant Psychiatrist, Guest of Honour), Dr. N. D. Londhe (Registrar), Dr. Samir Bajpai (Head, CDC), Dr. Manoj Chopkar (DSW), Dr. Sanjay Kumar, Dr. Y. Vijay Babu, Dr. Chetna S. Rajput.',
     inaugurationImg: {
-      src: '/images/litfest1-inauguration.jpeg',
+      src: 'images/litfest1-inauguration.jpeg',
       alt: 'LITFEST 2026 Jungle Karma inauguration at Hira Auditorium',
       caption: 'LITFEST 2026 “Jungle Karma” Inauguration — 5th February 2026',
     },
@@ -845,8 +845,8 @@ export const LITFEST_ITEMS: LitfestItem[] = [
         studentImpact: 'Strengthened general awareness, analytical reasoning, and structured thinking.',
         societalImpact: 'Encouraged engagement with current affairs and real-world issues.',
         images: [
-          { src: '/images/hindu-quiz-1.jpg', alt: 'The Hindu Quiz at Hira Auditorium', caption: 'The Hindu Quiz — 4th Feb 2026' },
-          { src: '/images/hindu-quiz-2.jpg', alt: 'The Hindu Quiz highlight', caption: 'First edition hosted at NIT Raipur', orientation: 'portrait', contain: true },
+          { src: 'images/hindu-quiz-1.jpg', alt: 'The Hindu Quiz at Hira Auditorium', caption: 'The Hindu Quiz — 4th Feb 2026' },
+          { src: 'images/hindu-quiz-2.jpg', alt: 'The Hindu Quiz highlight', caption: 'First edition hosted at NIT Raipur', orientation: 'portrait', contain: true },
         ],
         source: 'Literati Report 2025-26',
       },
@@ -883,7 +883,7 @@ export const LITFEST_ITEMS: LitfestItem[] = [
         studentImpact: 'Improved creative thinking, narrative structuring, and linguistic expression.',
         societalImpact: 'Promoted storytelling as a medium of expression and appreciation for creative arts.',
         images: [
-          { src: '/images/storyforge1-1.jpeg', alt: 'Story Forge Championship February 2026', caption: 'Story Forge Championship — 5th Feb 2026' },
+          { src: 'images/storyforge1-1.jpeg', alt: 'Story Forge Championship February 2026', caption: 'Story Forge Championship — 5th Feb 2026' },
         ],
         source: 'Literati Report 2025-26',
       },
@@ -920,8 +920,8 @@ export const LITFEST_ITEMS: LitfestItem[] = [
           { position: '3rd Position', name: 'Yash Agrawal' },
         ],
         images: [
-          { src: '/images/tubetrolls2-1.png', alt: 'Tube Trolls 6.0 Extempore photo', caption: 'Tube Trolls 6.0 — Extempore Round', orientation: 'portrait', contain: true },
-          { src: '/images/tubetrolls2-2.jpg', alt: 'Tube Trolls 6.0 Parliamentary Debate photo', caption: 'Tube Trolls 6.0 — Parliamentary Debate', orientation: 'portrait', contain: true },
+          { src: 'images/tubetrolls2-1.png', alt: 'Tube Trolls 6.0 Extempore photo', caption: 'Tube Trolls 6.0 — Extempore Round', orientation: 'portrait', contain: true },
+          { src: 'images/tubetrolls2-2.jpg', alt: 'Tube Trolls 6.0 Parliamentary Debate photo', caption: 'Tube Trolls 6.0 — Parliamentary Debate', orientation: 'portrait', contain: true },
         ],
         source: 'LITFEST 2.0 REPORT',
       },
@@ -937,7 +937,7 @@ export const LITFEST_ITEMS: LitfestItem[] = [
         studentImpact: 'Enhanced public speaking, critical thinking, teamwork, and spontaneous articulation.',
         societalImpact: 'Encouraged civic awareness, informed discussions, and democratic engagement.',
         images: [
-          { src: '/images/tubetrolls1-1.jpg', alt: 'Tube Trolls Championship February 2026', caption: 'Tube Trolls Championship — Feb 2026' },
+          { src: 'images/tubetrolls1-1.jpg', alt: 'Tube Trolls Championship February 2026', caption: 'Tube Trolls Championship — Feb 2026' },
         ],
         source: 'Literati Report 2025-26',
       },
@@ -975,7 +975,7 @@ export const LITFEST_ITEMS: LitfestItem[] = [
         studentImpact: 'Enhanced confidence in self-expression, stage presence, and emotional articulation.',
         societalImpact: 'Provided a platform for voices across languages and themes.',
         images: [
-          { src: '/images/poetryslam1-1.jpeg', alt: 'Poetry Slam February 2026', caption: 'Poetry Slam — 7th Feb 2026 at D2', orientation: 'portrait', contain: true },
+          { src: 'images/poetryslam1-1.jpeg', alt: 'Poetry Slam February 2026', caption: 'Poetry Slam — 7th Feb 2026 at D2', orientation: 'portrait', contain: true },
         ],
         source: 'Literati Report 2025-26',
       },
@@ -1004,12 +1004,12 @@ export const LITFEST_ITEMS: LitfestItem[] = [
         ],
         winnersNote: 'Winner names: Data unavailable in report.',
         images: [
-          { src: '/images/marathon2-1.jpg', alt: 'Literary Marathon station 1', caption: 'Literary Marathon — 2nd Nov 2026' },
-          { src: '/images/marathon2-2.jpg', alt: 'Literary Marathon station 2', caption: 'PPT Hall stations' },
-          { src: '/images/marathon2-3.jpg', alt: 'Literary Marathon participants', caption: 'Participants at work' },
-          { src: '/images/marathon2-4.jpg', alt: 'Literary Marathon round', caption: 'Five-station challenge' },
-          { src: '/images/marathon2-5.jpg', alt: 'Literary Marathon hall view', caption: 'Score sheet evaluation' },
-          { src: '/images/marathon2-6.jpg', alt: 'Literary Marathon conclusion', caption: 'Literary Marathon — Blue Pulse' },
+          { src: 'images/marathon2-1.jpg', alt: 'Literary Marathon station 1', caption: 'Literary Marathon — 2nd Nov 2026' },
+          { src: 'images/marathon2-2.jpg', alt: 'Literary Marathon station 2', caption: 'PPT Hall stations' },
+          { src: 'images/marathon2-3.jpg', alt: 'Literary Marathon participants', caption: 'Participants at work' },
+          { src: 'images/marathon2-4.jpg', alt: 'Literary Marathon round', caption: 'Five-station challenge' },
+          { src: 'images/marathon2-5.jpg', alt: 'Literary Marathon hall view', caption: 'Score sheet evaluation' },
+          { src: 'images/marathon2-6.jpg', alt: 'Literary Marathon conclusion', caption: 'Literary Marathon — Blue Pulse' },
         ],
         source: 'LITFEST 2.0 REPORT',
       },
@@ -1029,9 +1029,9 @@ export const LITFEST_ITEMS: LitfestItem[] = [
           { number: 'Station 5', title: 'Speed Reading & Recall', description: '200–250 word passage with factual recall questions (+2 each).', maxPoints: '10 pts' },
         ],
         images: [
-          { src: '/images/litfest1-sidequest-1.jpeg', alt: 'LitFest 2026 Side Quests photo 1', caption: 'Side Quests — Feb 2026' },
-          { src: '/images/litfest1-sidequest-2.jpeg', alt: 'LitFest 2026 Side Quests photo 2', caption: 'Participants competing' },
-          { src: '/images/litfest1-sidequest-3.jpeg', alt: 'LitFest 2026 Side Quests photo 3', caption: 'Classroom sessions' },
+          { src: 'images/litfest1-sidequest-1.jpeg', alt: 'LitFest 2026 Side Quests photo 1', caption: 'Side Quests — Feb 2026' },
+          { src: 'images/litfest1-sidequest-2.jpeg', alt: 'LitFest 2026 Side Quests photo 2', caption: 'Participants competing' },
+          { src: 'images/litfest1-sidequest-3.jpeg', alt: 'LitFest 2026 Side Quests photo 3', caption: 'Classroom sessions' },
         ],
         source: 'Literati Report 2025-26',
       },
@@ -1062,8 +1062,8 @@ export const LITFEST_ITEMS: LitfestItem[] = [
           { position: '3rd Position', name: 'Dhawal Shah' },
         ],
         images: [
-          { src: '/images/abyssal-1.jpg', alt: 'Abyssal Tribunal courtroom debate at PPT Hall', caption: 'Abyssal Tribunal — Trial of Saul Goodman (2 Nov 2026)' },
-          { src: '/images/abyssal-2.jpg', alt: 'Abyssal Tribunal judges and participants', caption: 'Judges Dr. Premlata Sinha & Dr. Vintee Rawalkar Das with finalists' },
+          { src: 'images/abyssal-1.jpg', alt: 'Abyssal Tribunal courtroom debate at PPT Hall', caption: 'Abyssal Tribunal — Trial of Saul Goodman (2 Nov 2026)' },
+          { src: 'images/abyssal-2.jpg', alt: 'Abyssal Tribunal judges and participants', caption: 'Judges Dr. Premlata Sinha & Dr. Vintee Rawalkar Das with finalists' },
         ],
         source: 'LITFEST 2.0 REPORT',
       },
@@ -1108,8 +1108,8 @@ export const LITFEST_ITEMS: LitfestItem[] = [
         studentImpact: 'Developed diplomatic skills, negotiation techniques, policy understanding, public speaking, and structured argumentation.',
         societalImpact: 'Participation from 3+ schools and multiple colleges, enabling inter-institutional networking and civic engagement.',
         images: [
-          { src: '/images/mun2-1.jpg', alt: 'NITRRMUN 2.0 session photo 1', caption: 'NITRRMUN 2.0 — 1st November 2026', orientation: 'portrait', contain: true },
-          { src: '/images/mun2-2.jpg', alt: 'NITRRMUN 2.0 session photo 2', caption: 'Committee deliberations across smart classrooms', orientation: 'portrait', contain: true },
+          { src: 'images/mun2-1.jpg', alt: 'NITRRMUN 2.0 session photo 1', caption: 'NITRRMUN 2.0 — 1st November 2026', orientation: 'portrait', contain: true },
+          { src: 'images/mun2-2.jpg', alt: 'NITRRMUN 2.0 session photo 2', caption: 'Committee deliberations across smart classrooms', orientation: 'portrait', contain: true },
         ],
         source: 'LITFEST 2.0 REPORT',
       },
@@ -1136,8 +1136,8 @@ export const LITFEST_ITEMS: LitfestItem[] = [
           },
         ],
         images: [
-          { src: '/images/mun1-1.jpg', alt: 'MUN February 2026 photo 1', caption: 'MUN — 6th Feb 2026, Architecture Dept.' },
-          { src: '/images/mun1-2.jpg', alt: 'MUN February 2026 photo 2', caption: 'Delegates in committee session' },
+          { src: 'images/mun1-1.jpg', alt: 'MUN February 2026 photo 1', caption: 'MUN — 6th Feb 2026, Architecture Dept.' },
+          { src: 'images/mun1-2.jpg', alt: 'MUN February 2026 photo 2', caption: 'Delegates in committee session' },
         ],
         source: 'Literati Report 2025-26',
       },
@@ -1169,7 +1169,7 @@ export const LITFEST_ITEMS: LitfestItem[] = [
         studentImpact: 'Built editorial and publishing skills relevant to journalism, content creation, and digital storytelling.',
         societalImpact: 'Promoted literary diversity, scientific temper, and global engagement beyond campus.',
         images: [
-          { src: '/images/shilpi-10.png', alt: 'Shilpi 10th Edition cover themed Jungle Karma by Harshit Jhariya', caption: 'Shilpi 10th Edition (2026) — Cover by Harshit Jhariya (IT, 4th Sem)', orientation: 'portrait', contain: true },
+          { src: 'images/shilpi-10.png', alt: 'Shilpi 10th Edition cover themed Jungle Karma by Harshit Jhariya', caption: 'Shilpi 10th Edition (2026) — Cover by Harshit Jhariya (IT, 4th Sem)', orientation: 'portrait', contain: true },
         ],
         source: 'LITFEST 2.0 REPORT',
       },
@@ -1190,7 +1190,7 @@ export const LITFEST_ITEMS: LitfestItem[] = [
           'International write-ups from Singapore enriching cultural diversity.',
         ],
         images: [
-          { src: '/images/shilpi-9.jpeg', alt: 'Shilpi 9th Edition cover themed Chronicles of Cosmos', caption: 'Shilpi 9th Edition (2025) — Chronicles of Cosmos', orientation: 'portrait', contain: true },
+          { src: 'images/shilpi-9.jpeg', alt: 'Shilpi 9th Edition cover themed Chronicles of Cosmos', caption: 'Shilpi 9th Edition (2025) — Chronicles of Cosmos', orientation: 'portrait', contain: true },
         ],
         source: 'Literati Report 2025-26',
       },
@@ -1203,19 +1203,19 @@ export const LITFEST_ARCHIVE_EXTRAS = [
     title: 'Finale Event: Air Crash (8th Feb 2026)',
     description:
       'Grand finale of LITFEST 2026 at Hira Hall (3:00–6:00 PM) where participants assumed fictional or real-life characters and argued why they deserved survival in a crisis scenario.',
-    image: { src: '/images/aircrash1-1.jpeg', alt: 'Air Crash finale event at Hira Hall', caption: 'Air Crash Finale — 8th Feb 2026' },
+    image: { src: 'images/aircrash1-1.jpeg', alt: 'Air Crash finale event at Hira Hall', caption: 'Air Crash Finale — 8th Feb 2026' },
   },
   {
     title: 'Side Quests: Debate & Essay Writing (Feb 2026)',
     description:
       'Two-round Parliamentary + Turncoat Debate format, plus the Essay Writing competition on "the inner voice of the jungle" with 34 attendees.',
-    image: { src: '/images/litfest1-sidequest-1.jpeg', alt: 'Side Quests debate and essay event', caption: 'Side Quests — LITFEST 2026' },
+    image: { src: 'images/litfest1-sidequest-1.jpeg', alt: 'Side Quests debate and essay event', caption: 'Side Quests — LITFEST 2026' },
   },
   {
     title: 'Fun Quests (4th–8th Feb 2026)',
     description:
       'Held at Archi Hall intermittently throughout LITFEST 2026—featuring Jenga, Chess, Scrabble, Dumb Charades, and Snake & Ladders.',
-    image: { src: '/images/litfest1-funquest-1.jpeg', alt: 'Fun Quests games at Archi Hall', caption: 'Fun Quests — Archi Hall' },
+    image: { src: 'images/litfest1-funquest-1.jpeg', alt: 'Fun Quests games at Archi Hall', caption: 'Fun Quests — Archi Hall' },
   },
 ];
 

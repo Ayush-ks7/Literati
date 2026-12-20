@@ -103,7 +103,7 @@ export function HallOfFamePage({ onPreviewImage }: HallOfFamePageProps) {
             className="shilpi-cover"
             onClick={() =>
               onPreviewImage({
-                src: '/images/shilpi-10.png',
+                src: 'images/shilpi-10.png',
                 alt: 'Shilpi 10th Edition official cover by Harshit Jhariya',
                 caption: 'Shilpi 10th Edition (2026) — Jungle Karma · Winning cover by Harshit Jhariya',
               })
@@ -111,7 +111,7 @@ export function HallOfFamePage({ onPreviewImage }: HallOfFamePageProps) {
             aria-label="Open larger preview of Harshit Jhariya's winning Shilpi cover"
           >
             <img
-              src="/images/shilpi-10.png"
+              src="images/shilpi-10.png"
               alt="Shilpi 10th Edition official cover by Harshit Jhariya"
               loading="lazy"
             />

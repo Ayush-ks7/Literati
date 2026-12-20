@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Redirecting… | Literati — NIT Raipur</title>
+    <script>
+      // Redirect mistyped subpaths back to the GitHub Pages project root, keeping any hash route.
+      const parts = window.location.pathname.split('/').filter(Boolean);
+      const repoRoot = window.location.hostname.endsWith('github.io') && parts.length > 0
+        ? '/' + parts[0] + '/'
+        : '/';
+      window.location.replace(repoRoot + window.location.hash);
+    </script>
+  </head>
+  <body style="font-family: system-ui, sans-serif; background: #f7f4ec; color: #1c2222; padding: 2rem;">
+    <p>Redirecting to <a href="/Literati/" style="color: #0f5c5c;">Literati — NIT Raipur</a>…</p>
+  </body>
+</html>
+

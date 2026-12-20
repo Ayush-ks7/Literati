@@ -45,7 +45,7 @@ export function HomePage({ onNavigate, onOpenEventsCategory, onPreviewImage }: H
                 type="button"
                 onClick={() =>
                   onPreviewImage({
-                    src: '/images/abyssal-1.jpg',
+                    src: 'images/abyssal-1.jpg',
                     alt: 'Abyssal Tribunal courtroom debate at PPT Hall during LITFEST 2.0',
                     caption: 'Abyssal Tribunal — LITFEST 2.0 “Blue Pulse” (2nd November 2026)',
                   })
@@ -54,7 +54,7 @@ export function HomePage({ onNavigate, onOpenEventsCategory, onPreviewImage }: H
                 aria-label="Open larger view of Abyssal Tribunal photo"
               >
                 <img
-                  src="/images/abyssal-1.jpg"
+                  src="images/abyssal-1.jpg"
                   alt="Abyssal Tribunal courtroom debate at PPT Hall during LITFEST 2.0"
                 />
               </button>
@@ -66,7 +66,7 @@ export function HomePage({ onNavigate, onOpenEventsCategory, onPreviewImage }: H
                 type="button"
                 onClick={() =>
                   onPreviewImage({
-                    src: '/images/shilpi-10.png',
+                    src: 'images/shilpi-10.png',
                     alt: 'Shilpi 10th Edition cover themed Jungle Karma',
                     caption: 'Shilpi 10th Edition (2026) — Jungle Karma · Cover by Harshit Jhariya',
                   })
@@ -74,7 +74,7 @@ export function HomePage({ onNavigate, onOpenEventsCategory, onPreviewImage }: H
                 style={{ padding: 0, border: 0, width: '100%', cursor: 'pointer', display: 'block', background: 'none' }}
                 aria-label="Open larger view of Shilpi 10th Edition cover"
               >
-                <img src="/images/shilpi-10.png" alt="Shilpi 10th Edition cover themed Jungle Karma" />
+                <img src="images/shilpi-10.png" alt="Shilpi 10th Edition cover themed Jungle Karma" />
               </button>
               <figcaption>Shilpi 10th Ed. · Jungle Karma</figcaption>
             </figure>
@@ -84,7 +84,7 @@ export function HomePage({ onNavigate, onOpenEventsCategory, onPreviewImage }: H
                 type="button"
                 onClick={() =>
                   onPreviewImage({
-                    src: '/images/shilpi-9.jpeg',
+                    src: 'images/shilpi-9.jpeg',
                     alt: 'Shilpi 9th Edition cover themed Chronicles of Cosmos',
                     caption: 'Shilpi 9th Edition (2025) — Chronicles of Cosmos',
                   })
@@ -92,7 +92,7 @@ export function HomePage({ onNavigate, onOpenEventsCategory, onPreviewImage }: H
                 style={{ padding: 0, border: 0, width: '100%', cursor: 'pointer', display: 'block', background: 'none' }}
                 aria-label="Open larger view of Shilpi 9th Edition cover"
               >
-                <img src="/images/shilpi-9.jpeg" alt="Shilpi 9th Edition cover themed Chronicles of Cosmos" />
+                <img src="images/shilpi-9.jpeg" alt="Shilpi 9th Edition cover themed Chronicles of Cosmos" />
               </button>
               <figcaption>Shilpi 9th Ed. · Cosmos</figcaption>
             </figure>
@@ -273,7 +273,7 @@ export function HomePage({ onNavigate, onOpenEventsCategory, onPreviewImage }: H
             <article className="highlight-card">
               <div className="highlight-media">
                 <img
-                  src="/images/hindu-quiz-1.jpg"
+                  src="images/hindu-quiz-1.jpg"
                   alt="The Hindu Quiz at Hira Auditorium during LITFEST 2026"
                   loading="lazy"
                 />
@@ -301,7 +301,7 @@ export function HomePage({ onNavigate, onOpenEventsCategory, onPreviewImage }: H
             <article className="highlight-card">
               <div className="highlight-media">
                 <img
-                  src="/images/rr-cover-2.jpg"
+                  src="images/rr-cover-2.jpg"
                   alt="Readers Rendezvous monthly book club meeting on campus"
                   loading="lazy"
                 />
@@ -329,7 +329,7 @@ export function HomePage({ onNavigate, onOpenEventsCategory, onPreviewImage }: H
             <article className="highlight-card">
               <div className="highlight-media highlight-media-contain">
                 <img
-                  src="/images/campus-chronicles-1.jpg"
+                  src="images/campus-chronicles-1.jpg"
                   alt="Campus Chronicles monthly digital newspaper"
                   loading="lazy"
                 />
