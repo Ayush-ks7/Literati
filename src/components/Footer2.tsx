@@ -887,7 +887,7 @@ export function Footer2({ onNavigate, onOpenEventsCategory }: Footer2Props) {
             </ul>
 
             <h2 className="f2-label f2-sub">Venues</h2>
-            <p className="f2-text">Pi Chai · Hira Hall · Hira Auditorium</p>
+            <p className="f2-text">Pi Chai · Hira Auditorium </p>
             <a href={MAP_URL} target="_blank" rel="noopener noreferrer" className="f2-link">
               View NIT Raipur on map
               <ArrowUpRight size={14} aria-hidden="true" />
