@@ -1,5 +1,5 @@
 import { useRef, useState } from 'react';
-import { Calendar, Clock, Info, MapPin, Trophy, Users } from 'lucide-react';
+import { Calendar, Clock, Info, MapPin, Users } from 'lucide-react';
 import {
   EXTRA_MINI_EVENT,
   EXTRA_ONLINE_INITIATIVE,
@@ -14,6 +14,8 @@ import {
 } from '../data/literatiData';
 import { DataUnavailable } from '../components/DataUnavailable';
 import { GalleryStrip } from '../components/GalleryStrip';
+import { LitfestSectionCard } from '../components/LitfestSectionCard';
+import '../components/LitfestScrapbook.css';
 
 export type EventCategory = 'online' | 'readers' | 'mini' | 'litfest';
 
@@ -606,371 +608,566 @@ export function EventsPage({ activeCategory, onCategoryChange, onPreviewImage }:
         role="tabpanel"
         aria-labelledby="tab-litfest"
         hidden={activeCategory !== 'litfest'}
+        className="sb-shell"
+        data-theme={litfestFilter}
       >
-        <div className="page-section">
-          <div className="container">
-            <div className="section-header">
-              <span className="eyebrow">Flagship Annual Festival</span>
-              <h2 className="section-title">LITFEST &amp; Shilpi</h2>
-              <p className="section-desc">
-                Featuring both documented editions: <strong>LITFEST 2.0 — Blue Pulse</strong> (Oct–Nov 2026)
-                and <strong>LITFEST 2026 — Jungle Karma</strong> (Feb 2026), alongside the 9th and 10th
-                editions of NIT Raipur’s annual college magazine <strong>Shilpi</strong>.
-              </p>
+            {/* Literary & Event-Related Small Bright Motifs distributed uniformly */}
+            <div className="sb-decor-layer" aria-hidden="true">
+              {/* 1. Open Book (Left, 5%) */}
+              <svg
+                className="sb-motif-float"
+                width="68"
+                height="68"
+                viewBox="0 0 140 110"
+                fill="none"
+                stroke="#FFD54F"
+                strokeWidth="4.5"
+                style={{ position: 'absolute', top: '5%', left: '18px', opacity: 0.78 }}
+              >
+                <path d="M10,20 Q45,5 70,20 L70,90 Q45,75 10,90 Z" />
+                <path d="M130,20 Q95,5 70,20 L70,90 Q95,75 130,90 Z" />
+                <line x1="25" y1="38" x2="55" y2="38" />
+                <line x1="85" y1="38" x2="115" y2="38" />
+              </svg>
+
+              {/* 2. Stage Microphone (Right, 18%) */}
+              <svg
+                className="sb-motif-float-slow"
+                width="68"
+                height="68"
+                viewBox="0 0 105 115"
+                fill="none"
+                stroke="#FF80AB"
+                strokeWidth="4.5"
+                style={{ position: 'absolute', top: '18%', right: '18px', opacity: 0.78 }}
+              >
+                <rect x="35" y="10" width="32" height="52" rx="16" />
+                <path d="M23,46 A28,28 0 0,0 79,46" />
+                <line x1="51" y1="74" x2="51" y2="105" />
+                <line x1="31" y1="105" x2="71" y2="105" />
+              </svg>
+
+              {/* 3. Quill Feather (Left, 32%) */}
+              <svg
+                className="sb-motif-float-slow"
+                width="68"
+                height="68"
+                viewBox="0 0 120 125"
+                fill="none"
+                stroke="#64FFDA"
+                strokeWidth="4.5"
+                style={{ position: 'absolute', top: '32%', left: '20px', opacity: 0.78 }}
+              >
+                <path d="M20,110 C25,55 60,15 105,5 C95,45 70,85 20,110 Z" />
+                <line x1="15" y1="118" x2="88" y2="25" />
+              </svg>
+
+              {/* 4. Compass Rose (Right, 46%) */}
+              <svg
+                className="sb-motif-float"
+                width="72"
+                height="72"
+                viewBox="0 0 110 110"
+                fill="none"
+                stroke="#FFB74D"
+                strokeWidth="4.5"
+                style={{ position: 'absolute', top: '46%', right: '20px', opacity: 0.78 }}
+              >
+                <circle cx="55" cy="55" r="46" />
+                <polygon points="55,14 64,46 96,55 64,64 55,96 46,64 14,55 46,46" />
+              </svg>
+
+              {/* 5. Scales of Justice (Left, 60%) */}
+              <svg
+                className="sb-motif-float"
+                width="72"
+                height="72"
+                viewBox="0 0 120 120"
+                fill="none"
+                stroke="#FF8A65"
+                strokeWidth="4.5"
+                style={{ position: 'absolute', top: '60%', left: '18px', opacity: 0.78 }}
+              >
+                <line x1="60" y1="10" x2="60" y2="105" />
+                <line x1="20" y1="30" x2="100" y2="30" />
+                <path d="M20,30 L8,65 L32,65 Z" />
+                <path d="M100,30 L88,65 L112,65 Z" />
+                <line x1="35" y1="105" x2="85" y2="105" />
+              </svg>
+
+              {/* 6. Globe (Right, 74%) */}
+              <svg
+                className="sb-motif-float-slow"
+                width="68"
+                height="68"
+                viewBox="0 0 110 110"
+                fill="none"
+                stroke="#4FC3F7"
+                strokeWidth="4.5"
+                style={{ position: 'absolute', top: '74%', right: '18px', opacity: 0.78 }}
+              >
+                <circle cx="55" cy="55" r="45" />
+                <ellipse cx="55" cy="55" rx="22" ry="45" />
+                <line x1="10" y1="55" x2="100" y2="55" />
+                <line x1="20" y1="32" x2="90" y2="32" />
+                <line x1="20" y1="78" x2="90" y2="78" />
+              </svg>
+
+              {/* 7. Open Book (Left, 88%) */}
+              <svg
+                className="sb-motif-float"
+                width="68"
+                height="68"
+                viewBox="0 0 140 110"
+                fill="none"
+                stroke="#CE93D8"
+                strokeWidth="4.5"
+                style={{ position: 'absolute', top: '88%', left: '20px', opacity: 0.78 }}
+              >
+                <path d="M10,20 Q45,5 70,20 L70,90 Q45,75 10,90 Z" />
+                <path d="M130,20 Q95,5 70,20 L70,90 Q95,75 130,90 Z" />
+                <line x1="25" y1="38" x2="55" y2="38" />
+                <line x1="85" y1="38" x2="115" y2="38" />
+              </svg>
+
+              {/* Blue Pulse: Roaming Fishes, Sea Turtles, Octopuses & Jellyfish from top to bottom */}
+              {litfestFilter === 'litfest2' && (
+                <>
+                  {/* Fish 1 (Top, 8%) */}
+                  <svg
+                    className="sb-swim-right"
+                    width="64"
+                    height="40"
+                    viewBox="0 0 64 40"
+                    fill="#7FE3E0"
+                    style={{ position: 'absolute', top: '8%', left: 0, opacity: 0.52, animationDuration: '24s' }}
+                  >
+                    <path d="M48,20 C38,8 20,8 10,20 C20,32 38,32 48,20 Z" />
+                    <polygon points="10,20 0,10 0,30" />
+                    <circle cx="40" cy="17" r="2.2" fill="#061329" />
+                  </svg>
+
+                  {/* Sea Turtle 1 (20%) */}
+                  <svg
+                    className="sb-swim-left"
+                    width="74"
+                    height="50"
+                    viewBox="0 0 80 54"
+                    fill="#80CBC4"
+                    style={{ position: 'absolute', top: '20%', left: 0, opacity: 0.55, animationDuration: '34s' }}
+                  >
+                    <ellipse cx="40" cy="27" rx="22" ry="15" fill="#4DB6AC" />
+                    <circle cx="66" cy="27" r="8" />
+                    <ellipse cx="48" cy="10" rx="8" ry="5" transform="rotate(-25 48 10)" />
+                    <ellipse cx="48" cy="44" rx="8" ry="5" transform="rotate(25 48 44)" />
+                    <ellipse cx="24" cy="12" rx="6" ry="4" transform="rotate(20 24 12)" />
+                    <ellipse cx="24" cy="42" rx="6" ry="4" transform="rotate(-20 24 42)" />
+                  </svg>
+
+                  {/* Octopus 1 (34%) */}
+                  <svg
+                    className="sb-motif-float-slow"
+                    width="68"
+                    height="68"
+                    viewBox="0 0 80 80"
+                    fill="#FF8A80"
+                    style={{ position: 'absolute', top: '34%', right: '28px', opacity: 0.58 }}
+                  >
+                    <circle cx="40" cy="28" r="18" />
+                    <circle cx="33" cy="26" r="2.5" fill="#061329" />
+                    <circle cx="47" cy="26" r="2.5" fill="#061329" />
+                    <path d="M24,42 Q14,58 20,70 M32,44 Q28,60 32,74 M40,45 Q40,62 42,75 M48,44 Q52,60 50,74 M56,42 Q66,58 60,70" stroke="#FF8A80" strokeWidth="4" fill="none" strokeLinecap="round" />
+                  </svg>
+
+                  {/* Fish 2 (48%) */}
+                  <svg
+                    className="sb-swim-right"
+                    width="46"
+                    height="28"
+                    viewBox="0 0 64 40"
+                    fill="#F6E3A4"
+                    style={{ position: 'absolute', top: '48%', left: 0, opacity: 0.52, animationDuration: '19s' }}
+                  >
+                    <path d="M48,20 C38,8 20,8 10,20 C20,32 38,32 48,20 Z" />
+                    <polygon points="10,20 0,10 0,30" />
+                    <circle cx="40" cy="17" r="2.2" fill="#061329" />
+                  </svg>
+
+                  {/* Sea Turtle 2 (62%) */}
+                  <svg
+                    className="sb-swim-right"
+                    width="62"
+                    height="42"
+                    viewBox="0 0 80 54"
+                    fill="#A5D6A7"
+                    style={{ position: 'absolute', top: '62%', left: 0, opacity: 0.5, animationDuration: '30s' }}
+                  >
+                    <ellipse cx="40" cy="27" rx="22" ry="15" fill="#66BB6A" />
+                    <circle cx="66" cy="27" r="8" />
+                    <ellipse cx="48" cy="10" rx="8" ry="5" transform="rotate(-25 48 10)" />
+                    <ellipse cx="48" cy="44" rx="8" ry="5" transform="rotate(25 48 44)" />
+                  </svg>
+
+                  {/* Octopus 2 (76%) */}
+                  <svg
+                    className="sb-motif-float"
+                    width="56"
+                    height="56"
+                    viewBox="0 0 80 80"
+                    fill="#CE93D8"
+                    style={{ position: 'absolute', top: '76%', left: '24px', opacity: 0.55 }}
+                  >
+                    <circle cx="40" cy="28" r="18" />
+                    <circle cx="33" cy="26" r="2.5" fill="#061329" />
+                    <circle cx="47" cy="26" r="2.5" fill="#061329" />
+                    <path d="M24,42 Q14,58 20,70 M32,44 Q28,60 32,74 M40,45 Q40,62 42,75 M48,44 Q52,60 50,74 M56,42 Q66,58 60,70" stroke="#CE93D8" strokeWidth="4" fill="none" strokeLinecap="round" />
+                  </svg>
+
+                  {/* Fish 3 (88%) */}
+                  <svg
+                    className="sb-swim-left"
+                    width="54"
+                    height="34"
+                    viewBox="0 0 64 40"
+                    fill="#4FC3F7"
+                    style={{ position: 'absolute', top: '88%', left: 0, opacity: 0.52, animationDuration: '23s' }}
+                  >
+                    <path d="M48,20 C38,8 20,8 10,20 C20,32 38,32 48,20 Z" />
+                    <polygon points="10,20 0,10 0,30" />
+                    <circle cx="40" cy="17" r="2.2" fill="#061329" />
+                  </svg>
+                </>
+              )}
+
+              {/* Jungle Karma: Trees & Bushes */}
+              {litfestFilter === 'litfest1' && (
+                <>
+                  {/* Left Tree */}
+                  <svg
+                    width="110"
+                    height="160"
+                    viewBox="0 0 110 160"
+                    style={{ position: 'absolute', bottom: '0', left: '0', opacity: 0.42 }}
+                  >
+                    <rect x="46" y="85" width="16" height="75" fill="#6B4226" />
+                    <circle cx="54" cy="65" r="36" fill="#2E6B40" />
+                    <circle cx="32" cy="80" r="24" fill="#6A8D3A" />
+                    <circle cx="76" cy="80" r="24" fill="#6A8D3A" />
+                  </svg>
+                  {/* Right Tree & Bush */}
+                  <svg
+                    width="120"
+                    height="170"
+                    viewBox="0 0 120 170"
+                    style={{ position: 'absolute', bottom: '0', right: '0', opacity: 0.42 }}
+                  >
+                    <rect x="54" y="90" width="16" height="80" fill="#6B4226" />
+                    <circle cx="62" cy="68" r="38" fill="#2E6B40" />
+                    <circle cx="38" cy="86" r="26" fill="#6A8D3A" />
+                    <circle cx="86" cy="86" r="26" fill="#6A8D3A" />
+                  </svg>
+                  {/* Mid-page Bush Clusters */}
+                  <svg
+                    width="90"
+                    height="56"
+                    viewBox="0 0 90 56"
+                    fill="#6A8D3A"
+                    style={{ position: 'absolute', top: '38%', left: '-12px', opacity: 0.35 }}
+                  >
+                    <circle cx="25" cy="36" r="20" />
+                    <circle cx="48" cy="28" r="24" />
+                    <circle cx="70" cy="38" r="18" />
+                  </svg>
+                  <svg
+                    width="90"
+                    height="56"
+                    viewBox="0 0 90 56"
+                    fill="#6A8D3A"
+                    style={{ position: 'absolute', top: '66%', right: '-12px', opacity: 0.35 }}
+                  >
+                    <circle cx="25" cy="36" r="20" />
+                    <circle cx="48" cy="28" r="24" />
+                    <circle cx="70" cy="38" r="18" />
+                  </svg>
+                </>
+              )}
             </div>
 
-            <div className="subtab-bar" role="group" aria-label="Filter LITFEST editions">
-              <button
-                type="button"
-                className="subtab-btn"
-                aria-pressed={litfestFilter === 'all'}
-                onClick={() => setLitfestFilter('all')}
-              >
-                All Documented Editions
-              </button>
-              <button
-                type="button"
-                className="subtab-btn"
-                aria-pressed={litfestFilter === 'litfest2'}
-                onClick={() => setLitfestFilter('litfest2')}
-              >
-                LITFEST 2.0 · Blue Pulse (Oct–Nov 2026)
-              </button>
-              <button
-                type="button"
-                className="subtab-btn"
-                aria-pressed={litfestFilter === 'litfest1'}
-                onClick={() => setLitfestFilter('litfest1')}
-              >
-                LITFEST 2026 · Jungle Karma (Feb 2026)
-              </button>
-            </div>
+        <div className="container sb-content">
+          <div style={{ marginBottom: '1.5rem', color: '#FDFBF6' }}>
+            <h2
+              style={{
+                fontFamily: 'var(--sb-font-display)',
+                fontSize: 'clamp(2.2rem, 4.5vw, 3.3rem)',
+                color: '#FDFBF6',
+                margin: '0 0 0.35rem',
+              }}
+            >
+              LITFEST &amp; Shilpi Scrapbook
+            </h2>
+            <p style={{ color: 'rgb(253 251 246 / 0.88)', maxWidth: '64ch', fontSize: '1.02rem' }}>
+              Featuring both documented editions: <strong>LITFEST 2.0 — Blue Pulse</strong> (Oct–Nov 2026)
+              and <strong>LITFEST 2026 — Jungle Karma</strong> (Feb 2026), alongside the 9th and 10th
+              editions of NIT Raipur’s annual college magazine <strong>Shilpi</strong>.
+            </p>
+          </div>
 
-            {/* Edition Overview Banner */}
+          <div className="sb-folder-tabs" role="group" aria-label="Filter LITFEST editions">
+            <button
+              type="button"
+              className="sb-folder-tab"
+              data-tab="all"
+              aria-pressed={litfestFilter === 'all'}
+              onClick={() => setLitfestFilter('all')}
+            >
+              All Documented Editions
+            </button>
+            <button
+              type="button"
+              className="sb-folder-tab"
+              data-tab="litfest2"
+              aria-pressed={litfestFilter === 'litfest2'}
+              onClick={() => setLitfestFilter('litfest2')}
+            >
+              LITFEST 2.0 · Blue Pulse (Oct–Nov 2026)
+            </button>
+            <button
+              type="button"
+              className="sb-folder-tab"
+              data-tab="litfest1"
+              aria-pressed={litfestFilter === 'litfest1'}
+              onClick={() => setLitfestFilter('litfest1')}
+            >
+              LITFEST 2026 · Jungle Karma (Feb 2026)
+            </button>
+          </div>
+
+          <div key={litfestFilter} className="sb-stage">
             {(litfestFilter === 'all' || litfestFilter === 'litfest2') && (
-              <div className="showcase-card" style={{ marginBottom: '1.5rem' }}>
-                <div className="showcase-card-top">
-                  <div>
-                    <span className="badge badge-dark" style={{ marginBottom: '0.45rem' }}>
-                      LITFEST 2.0 REPORT.docx
+              <article className="sb-page">
+                <header className="sb-taped-header">
+                  <div className="sb-title-wrap">
+                    <h3 className="sb-heading">{LITFEST_META.litfest2.title}</h3>
+                  </div>
+                  <span className="sb-edition-tag is-blue">Blue Pulse Edition</span>
+                </header>
+
+                <div className="sb-edition-block">
+                  <div className="sb-stamps">
+                    <span className="sb-stamp">
+                      <Calendar size={14} aria-hidden="true" /> {LITFEST_META.litfest2.dates}
                     </span>
-                    <h3>{LITFEST_META.litfest2.title}</h3>
-                    <div className="event-meta" style={{ marginTop: '0.45rem' }}>
-                      <span>
-                        <Calendar size={14} aria-hidden="true" /> {LITFEST_META.litfest2.dates}
+                    <span className="sb-stamp">
+                      <MapPin size={14} aria-hidden="true" /> {LITFEST_META.litfest2.venue}
+                    </span>
+                  </div>
+                  <div className="sb-theme-note">Theme: {LITFEST_META.litfest2.theme}</div>
+                  <p className="sb-body-text">
+                    <strong>Dignitaries:</strong> {LITFEST_META.litfest2.dignitaries}
+                  </p>
+                  <div className="sb-polaroid-grid">
+                    <button
+                      type="button"
+                      className="sb-polaroid"
+                      onClick={() => onPreviewImage(LITFEST_META.litfest2.inaugurationImg)}
+                      aria-label={`Open photo: ${LITFEST_META.litfest2.inaugurationImg.alt}`}
+                    >
+                      <img
+                        src={LITFEST_META.litfest2.inaugurationImg.src}
+                        alt={LITFEST_META.litfest2.inaugurationImg.alt}
+                        loading="lazy"
+                      />
+                      <span className="sb-polaroid-caption">
+                        {LITFEST_META.litfest2.inaugurationImg.caption}
                       </span>
-                      <span>
-                        <MapPin size={14} aria-hidden="true" /> {LITFEST_META.litfest2.venue}
-                      </span>
-                    </div>
+                    </button>
                   </div>
                 </div>
-                <div className="showcase-card-body showcase-two-col">
-                  <div style={{ display: 'grid', gap: '0.75rem' }}>
-                    <p style={{ fontSize: '0.95rem', color: 'var(--charcoal)' }}>
-                      <strong>Theme:</strong> {LITFEST_META.litfest2.theme}
-                    </p>
-                    <p style={{ fontSize: '0.88rem', color: 'var(--charcoal-muted)' }}>
-                      <strong style={{ color: 'var(--charcoal)' }}>Dignitaries:</strong>{' '}
-                      {LITFEST_META.litfest2.dignitaries}
-                    </p>
-                  </div>
-                  <GalleryStrip
-                    images={[LITFEST_META.litfest2.inaugurationImg]}
-                    onSelect={onPreviewImage}
-                    ariaLabel="LITFEST 2.0 Inauguration photo"
-                  />
-                </div>
-              </div>
+              </article>
             )}
 
             {(litfestFilter === 'all' || litfestFilter === 'litfest1') && (
-              <div className="showcase-card" style={{ marginBottom: '2rem' }}>
-                <div className="showcase-card-top">
-                  <div>
-                    <span className="badge" style={{ marginBottom: '0.45rem' }}>
-                      Literati Report 2025-26.docx
+              <article className="sb-page">
+                <header className="sb-taped-header">
+                  <div className="sb-title-wrap">
+                    <h3 className="sb-heading">{LITFEST_META.litfest1.title}</h3>
+                  </div>
+                  <span className="sb-edition-tag is-jungle">Jungle Karma Edition</span>
+                </header>
+
+                <div className="sb-edition-block">
+                  <div className="sb-stamps">
+                    <span className="sb-stamp">
+                      <Calendar size={14} aria-hidden="true" /> {LITFEST_META.litfest1.dates}
                     </span>
-                    <h3>{LITFEST_META.litfest1.title}</h3>
-                    <div className="event-meta" style={{ marginTop: '0.45rem' }}>
-                      <span>
-                        <Calendar size={14} aria-hidden="true" /> {LITFEST_META.litfest1.dates}
+                    <span className="sb-stamp">
+                      <Users size={14} aria-hidden="true" /> {LITFEST_META.litfest1.participation}
+                    </span>
+                  </div>
+                  <div className="sb-theme-note">Theme: {LITFEST_META.litfest1.theme}</div>
+                  <p className="sb-body-text">
+                    <strong>Dignitaries:</strong> {LITFEST_META.litfest1.dignitaries}
+                  </p>
+                  <div className="sb-polaroid-grid">
+                    <button
+                      type="button"
+                      className="sb-polaroid"
+                      onClick={() => onPreviewImage(LITFEST_META.litfest1.inaugurationImg)}
+                      aria-label={`Open photo: ${LITFEST_META.litfest1.inaugurationImg.alt}`}
+                    >
+                      <img
+                        src={LITFEST_META.litfest1.inaugurationImg.src}
+                        alt={LITFEST_META.litfest1.inaugurationImg.alt}
+                        loading="lazy"
+                      />
+                      <span className="sb-polaroid-caption">
+                        {LITFEST_META.litfest1.inaugurationImg.caption}
                       </span>
-                      <span>
-                        <Users size={14} aria-hidden="true" /> {LITFEST_META.litfest1.participation}
-                      </span>
-                    </div>
+                    </button>
                   </div>
                 </div>
-                <div className="showcase-card-body showcase-two-col">
-                  <div style={{ display: 'grid', gap: '0.75rem' }}>
-                    <p style={{ fontSize: '0.95rem', color: 'var(--charcoal)' }}>
-                      <strong>Theme:</strong> {LITFEST_META.litfest1.theme}
-                    </p>
-                    <p style={{ fontSize: '0.88rem', color: 'var(--charcoal-muted)' }}>
-                      <strong style={{ color: 'var(--charcoal)' }}>Dignitaries:</strong>{' '}
-                      {LITFEST_META.litfest1.dignitaries}
-                    </p>
-                  </div>
-                  <GalleryStrip
-                    images={[LITFEST_META.litfest1.inaugurationImg]}
-                    onSelect={onPreviewImage}
-                    ariaLabel="LITFEST 2026 Jungle Karma Inauguration photo"
-                  />
-                </div>
-              </div>
+              </article>
             )}
 
-            {/* Main 8 Requested Components */}
-            <div className="showcase-stack">
-              {LITFEST_ITEMS.map((item) => {
-                const visibleEditions =
-                  litfestFilter === 'all'
-                    ? item.editions
-                    : item.editions.filter((e) => e.editionKey === litfestFilter);
-
+            {LITFEST_ITEMS.map((item, idx) => {
+              if (item.id !== 'shilpi') {
                 return (
-                  <article key={item.id} className="showcase-card">
-                    <div className="showcase-card-top">
-                      <div>
-                        <h3>{item.title}</h3>
-                        {item.subtitle && (
-                          <p style={{ fontSize: '0.9rem', color: 'var(--teal-dark)', fontWeight: 600 }}>
-                            {item.subtitle}
-                          </p>
+                  <LitfestSectionCard
+                    key={item.id}
+                    item={item}
+                    index={idx}
+                    litfestFilter={litfestFilter}
+                    onPreviewImage={onPreviewImage}
+                  />
+                );
+              }
+
+              const visibleEditions =
+                litfestFilter === 'all'
+                  ? item.editions
+                  : item.editions.filter((e) => e.editionKey === litfestFilter);
+
+              if (visibleEditions.length === 0) return null;
+
+              return (
+                <article key={item.id} className="sb-page">
+                  <header className="sb-taped-header">
+                    <div className="sb-title-wrap">
+                      <h3 className="sb-heading">{item.title}</h3>
+                    </div>
+                    <span className="sb-chapter-pin">Annual Magazine</span>
+                  </header>
+
+                  {item.subtitle && (
+                    <p className="sb-body-text" style={{ fontWeight: 700, marginBottom: '1rem' }}>
+                      {item.subtitle}
+                    </p>
+                  )}
+
+                  {visibleEditions.map((ed) => (
+                    <div key={`${item.id}-${ed.editionKey}-${ed.label}`} className="sb-edition-block">
+                      <span
+                        className={`sb-edition-tag ${
+                          ed.editionKey === 'litfest2' ? 'is-blue' : 'is-jungle'
+                        }`}
+                      >
+                        {ed.editionBadge} · {ed.label}
+                      </span>
+
+                      <div className="sb-stamps">
+                        <span className="sb-stamp">
+                          <Calendar size={14} aria-hidden="true" /> {ed.date}
+                        </span>
+                        {ed.venue && (
+                          <span className="sb-stamp">
+                            <MapPin size={14} aria-hidden="true" /> {ed.venue}
+                          </span>
                         )}
                       </div>
-                      {visibleEditions.length === 0 && <DataUnavailable compact />}
-                    </div>
 
-                    <div className="showcase-card-body">
-                      {visibleEditions.length === 0 ? (
-                        <DataUnavailable
-                          note={`${item.title} has no entry recorded for the selected LITFEST edition.`}
-                        />
-                      ) : (
-                        visibleEditions.map((ed, idx) => (
-                          <div
-                            key={`${item.id}-${ed.editionKey}-${ed.label}`}
-                            style={{
-                              display: 'grid',
-                              gap: '1.1rem',
-                              paddingBottom: idx < visibleEditions.length - 1 ? '1.35rem' : 0,
-                              borderBottom:
-                                idx < visibleEditions.length - 1
-                                  ? '1px dashed var(--rule-strong)'
-                                  : 'none',
-                            }}
-                          >
-                            <div style={{ display: 'flex', flexWrap: 'wrap', gap: '0.45rem', alignItems: 'center' }}>
-                              <span className={`badge ${ed.editionKey === 'litfest2' ? 'badge-dark' : ''}`}>
-                                {ed.editionBadge}
+                      {ed.theme && <div className="sb-theme-note">Theme: {ed.theme}</div>}
+
+                      <p className="sb-body-text">{ed.summary}</p>
+
+                      {ed.bullets && (
+                        <ul className="detail-list" style={{ fontSize: '1rem' }}>
+                          {ed.bullets.map((b) => (
+                            <li key={b}>{b}</li>
+                          ))}
+                        </ul>
+                      )}
+
+                      {ed.images.length > 0 && (
+                        <div className="sb-polaroid-grid">
+                          {ed.images.map((img) => (
+                            <button
+                              key={img.src}
+                              type="button"
+                              className="sb-polaroid"
+                              onClick={() => onPreviewImage(img)}
+                              aria-label={`Open cover: ${img.alt}`}
+                            >
+                              <img src={img.src} alt={img.alt} loading="lazy" />
+                              <span className="sb-polaroid-caption">
+                                {img.caption || img.alt}
                               </span>
-                              <span className="badge badge-muted">{ed.label}</span>
-                              {ed.collaboration && (
-                                <span className="badge badge-muted">Collab: {ed.collaboration}</span>
-                              )}
+                            </button>
+                          ))}
+                        </div>
+                      )}
+
+                      {(ed.studentImpact || ed.societalImpact) && (
+                        <div className="sb-sticky-grid">
+                          {ed.studentImpact && (
+                            <div className="sb-sticky">
+                              <strong>Student Growth Impact</strong>
+                              {ed.studentImpact}
                             </div>
-
-                            <div className="event-meta">
-                              <span>
-                                <Calendar size={14} aria-hidden="true" /> {ed.date}
-                              </span>
-                              {ed.time && (
-                                <span>
-                                  <Clock size={14} aria-hidden="true" /> {ed.time}
-                                </span>
-                              )}
-                              {ed.venue && (
-                                <span>
-                                  <MapPin size={14} aria-hidden="true" /> {ed.venue}
-                                </span>
-                              )}
-                              {ed.participation && (
-                                <span>
-                                  <Users size={14} aria-hidden="true" /> {ed.participation}
-                                </span>
-                              )}
+                          )}
+                          {ed.societalImpact && (
+                            <div className="sb-sticky">
+                              <strong>Societal Impact</strong>
+                              {ed.societalImpact}
                             </div>
-
-                            {ed.theme && (
-                              <p style={{ fontSize: '0.91rem', color: 'var(--teal-dark)' }}>
-                                <strong>Theme / Agenda:</strong> {ed.theme}
-                              </p>
-                            )}
-
-                            {/* Special Shilpi Cover Split */}
-                            {item.id === 'shilpi' && ed.images.length > 0 ? (
-                              <div className="showcase-two-col">
-                                <div style={{ display: 'grid', gap: '0.9rem' }}>
-                                  <p style={{ fontSize: '0.94rem', color: 'var(--charcoal-muted)' }}>
-                                    {ed.summary}
-                                  </p>
-                                  {ed.bullets && (
-                                    <ul className="detail-list">
-                                      {ed.bullets.map((b) => (
-                                        <li key={b}>{b}</li>
-                                      ))}
-                                    </ul>
-                                  )}
-                                </div>
-                                <button
-                                  type="button"
-                                  className="shilpi-cover"
-                                  onClick={() => onPreviewImage(ed.images[0])}
-                                  aria-label={`View larger cover for ${ed.label}`}
-                                >
-                                  <img src={ed.images[0].src} alt={ed.images[0].alt} loading="lazy" />
-                                </button>
-                              </div>
-                            ) : (
-                              <>
-                                <p style={{ fontSize: '0.94rem', color: 'var(--charcoal-muted)' }}>
-                                  {ed.summary}
-                                </p>
-                                {ed.bullets && (
-                                  <ul className="detail-list">
-                                    {ed.bullets.map((b) => (
-                                      <li key={b}>{b}</li>
-                                    ))}
-                                  </ul>
-                                )}
-                              </>
-                            )}
-
-                            {ed.attendees && (
-                              <p style={{ fontSize: '0.84rem', color: 'var(--charcoal-muted)' }}>
-                                <strong style={{ color: 'var(--charcoal)' }}>Judges / Dignitaries:</strong>{' '}
-                                {ed.attendees}
-                              </p>
-                            )}
-
-                            {ed.sections && (
-                              <div className="committee-grid">
-                                {ed.sections.map((sec) => (
-                                  <div key={sec.title} className="committee-card">
-                                    <h4>{sec.title}</h4>
-                                    <p>{sec.content}</p>
-                                  </div>
-                                ))}
-                              </div>
-                            )}
-
-                            {ed.committees && (
-                              <div className="committee-grid">
-                                {ed.committees.map((c) => (
-                                  <div key={c.name} className="committee-card">
-                                    <span className="station-num">{c.name}</span>
-                                    <h4>{c.fullName}</h4>
-                                    <p>
-                                      <strong style={{ color: 'var(--charcoal)' }}>Agenda:</strong> {c.agenda}
-                                    </p>
-                                    {c.chairs && (
-                                      <p style={{ color: 'var(--teal-dark)', fontWeight: 600 }}>
-                                        {c.chairs}
-                                      </p>
-                                    )}
-                                  </div>
-                                ))}
-                              </div>
-                            )}
-
-                            {ed.stations && (
-                              <div className="stations-grid">
-                                {ed.stations.map((st) => (
-                                  <div key={st.title} className="station-card">
-                                    <span className="station-num">
-                                      {st.number}
-                                      {st.maxPoints ? ` · ${st.maxPoints}` : ''}
-                                    </span>
-                                    <h4>{st.title}</h4>
-                                    <p>{st.description}</p>
-                                  </div>
-                                ))}
-                              </div>
-                            )}
-
-                            {ed.winners && (
-                              <div className="impact-box">
-                                <strong style={{ display: 'inline-flex', alignItems: 'center', gap: '0.35rem' }}>
-                                  <Trophy size={14} aria-hidden="true" /> Results &amp; Winners
-                                </strong>
-                                <ul className="detail-list" style={{ marginTop: '0.4rem' }}>
-                                  {ed.winners.map((w) => (
-                                    <li key={`${w.position}-${w.name}`}>
-                                      <strong>{w.position}:</strong> {w.name}
-                                    </li>
-                                  ))}
-                                </ul>
-                              </div>
-                            )}
-
-                            {ed.winnersNote && !ed.winners && (
-                              <div className="note-banner">
-                                <Info size={16} aria-hidden="true" style={{ flexShrink: 0, marginTop: '0.15rem' }} />
-                                <span>{ed.winnersNote}</span>
-                              </div>
-                            )}
-
-                            {(ed.studentImpact || ed.societalImpact) && (
-                              <div className="impact-grid">
-                                {ed.studentImpact && (
-                                  <div className="impact-box">
-                                    <strong>Student Growth Impact</strong>
-                                    {ed.studentImpact}
-                                  </div>
-                                )}
-                                {ed.societalImpact && (
-                                  <div className="impact-box">
-                                    <strong>Societal Impact</strong>
-                                    {ed.societalImpact}
-                                  </div>
-                                )}
-                              </div>
-                            )}
-
-                            {item.id !== 'shilpi' && ed.images.length > 0 && (
-                              <GalleryStrip
-                                images={ed.images}
-                                onSelect={onPreviewImage}
-                                ariaLabel={`${item.title} ${ed.editionBadge} photos`}
-                              />
-                            )}
-                          </div>
-                        ))
+                          )}
+                        </div>
                       )}
                     </div>
-                  </article>
-                );
-              })}
-            </div>
+                  ))}
+                </article>
+              );
+            })}
 
             {litfestFilter !== 'litfest2' && (
-              <div style={{ marginTop: '2.75rem' }}>
-                <div className="section-header" style={{ marginBottom: '1.25rem' }}>
-                  <span className="eyebrow">Archive · February 2026</span>
-                  <h3 style={{ fontSize: '1.85rem' }}>Additional LITFEST 2026 Segments</h3>
-                </div>
-                <div className="highlights-grid">
+              <article className="sb-page">
+                <header className="sb-taped-header">
+                  <div className="sb-title-wrap">
+                    <h3 className="sb-heading">Additional LITFEST 2026 Segments</h3>
+                  </div>
+                  <span className="sb-edition-tag is-jungle">Jungle Karma Extras</span>
+                </header>
+
+                <div className="sb-subgrid">
                   {LITFEST_ARCHIVE_EXTRAS.map((extra) => (
-                    <article key={extra.title} className="highlight-card">
+                    <div key={extra.title} className="sb-subcard">
+                      <h4>{extra.title}</h4>
+                      <p className="sb-body-text" style={{ fontSize: '0.95rem', marginBottom: '0.75rem' }}>
+                        {extra.description}
+                      </p>
                       <button
                         type="button"
-                        className="highlight-media"
-                        style={{ padding: 0, border: 0, cursor: 'pointer', width: '100%' }}
+                        className="sb-polaroid"
+                        style={{ width: '100%' }}
                         onClick={() => onPreviewImage(extra.image)}
                         aria-label={`View larger image: ${extra.image.caption}`}
                       >
                         <img src={extra.image.src} alt={extra.image.alt} loading="lazy" />
+                        <span className="sb-polaroid-caption">{extra.image.caption}</span>
                       </button>
-                      <div className="highlight-body">
-                        <h4 style={{ fontSize: '1.35rem' }}>{extra.title}</h4>
-                        <p>{extra.description}</p>
-                      </div>
-                    </article>
+                    </div>
                   ))}
                 </div>
-              </div>
+              </article>
             )}
           </div>
         </div>
