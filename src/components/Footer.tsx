@@ -16,7 +16,7 @@ export function Footer({ onNavigate }: FooterProps) {
       <div className="container">
         <div className="footer-grid">
           <div>
-            <h2>Literati — NIT Raipur</h2>
+            <h2>Literati — NIT Raipur editing now</h2>
             <p style={{ fontSize: '0.9rem', color: '#cde3e3', maxWidth: '40ch' }}>
               {CLUB_INFO.tagline}. Building a campus culture rooted in expression, dialogue, literature,
               and critical thought.

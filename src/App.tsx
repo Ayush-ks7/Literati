@@ -1,6 +1,8 @@
 import { useEffect, useState } from 'react';
 import { Header, type PageRoute } from './components/Header';
-import { Footer } from './components/Footer';
+// Temporarily disconnected last year's footer (Footer.tsx stays untouched)
+// import { Footer } from './components/Footer';
+import { Footer2 } from './components/Footer2';
 import { ImageLightbox } from './components/ImageLightbox';
 import { HomePage } from './pages/HomePage';
 import { EventsPage, type EventCategory } from './pages/EventsPage';
@@ -88,7 +90,8 @@ export function App() {
         {currentPage === 'hall-of-fame' && <HallOfFamePage onPreviewImage={setLightboxImage} />}
       </main>
 
-      <Footer onNavigate={navigate} />
+      {/* <Footer onNavigate={navigate} /> */}
+      <Footer2 onNavigate={navigate} onOpenEventsCategory={openEventsCategory} />
       <ImageLightbox image={lightboxImage} onClose={() => setLightboxImage(null)} />
     </>
   );
