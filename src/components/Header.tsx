@@ -1,7 +1,7 @@
 import { useRef } from 'react';
 import { Menu } from 'lucide-react';
 
-export type PageRoute = 'home' | 'events' | 'team' | 'hall-of-fame';
+export type PageRoute = 'home' | 'events' | 'mun' | 'team' | 'hall-of-fame';
 
 interface HeaderProps {
   currentPage: PageRoute;
@@ -11,6 +11,7 @@ interface HeaderProps {
 const NAV_ITEMS: { id: PageRoute; label: string; href: string }[] = [
   { id: 'home', label: 'Home', href: '#home' },
   { id: 'events', label: 'Events', href: '#events' },
+  { id: 'mun', label: 'NITRRMUN', href: '#mun' },
   { id: 'team', label: 'Our Team', href: '#team' },
   { id: 'hall-of-fame', label: 'Hall of Fame', href: '#hall-of-fame' },
 ];

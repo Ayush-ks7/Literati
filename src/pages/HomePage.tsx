@@ -100,7 +100,7 @@ export function HomePage({ onNavigate, onOpenEventsCategory, onPreviewImage }: H
         </div>
       </section>
 
-      <section className="fact-strip" aria-label="Documented report highlights">
+      <section className="fact-strip" aria-label="Club highlights">
         <div className="container fact-grid">
           <div className="fact-item">
             <div className="fact-value">200–250</div>
@@ -233,26 +233,6 @@ export function HomePage({ onNavigate, onOpenEventsCategory, onPreviewImage }: H
             </div>
           </div>
 
-          <aside className="report-source-card" aria-label="Source documents">
-            <h3>Archival Transparency</h3>
-            <p style={{ fontSize: '0.88rem', color: 'var(--charcoal-muted)', marginBottom: '1rem' }}>
-              Every event, date, name, and winner on this website is sourced directly from the two official
-              reports below. Unrecorded items are explicitly shown as <strong>Data unavailable</strong>.
-            </p>
-            <ul className="source-list">
-              {CLUB_INFO.sourceReports.map((rep) => (
-                <li key={rep.file}>
-                  <strong style={{ display: 'block', color: 'var(--teal-dark)' }}>{rep.file}</strong>
-                  <span style={{ fontSize: '0.8rem', fontWeight: 600, color: 'var(--charcoal)' }}>
-                    {rep.label}
-                  </span>
-                  <p style={{ fontSize: '0.82rem', color: 'var(--charcoal-muted)', marginTop: '0.25rem' }}>
-                    {rep.covers}
-                  </p>
-                </li>
-              ))}
-            </ul>
-          </aside>
         </div>
       </section>
 
@@ -261,7 +241,7 @@ export function HomePage({ onNavigate, onOpenEventsCategory, onPreviewImage }: H
           <div className="section-header-row">
             <div className="section-header" style={{ marginBottom: 0 }}>
               <span className="eyebrow">Featured Highlights</span>
-              <h2 className="section-title">Moments from the reports</h2>
+              <h2 className="section-title">Literati Highlights</h2>
             </div>
             <button type="button" className="btn btn-outline" onClick={() => onNavigate('events')}>
               <span>All Events</span>

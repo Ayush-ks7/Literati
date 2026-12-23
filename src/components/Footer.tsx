@@ -46,16 +46,10 @@ export function Footer({ onNavigate }: FooterProps) {
                   Hall of Fame
                 </a>
               </li>
-            </ul>
-          </div>
-
-          <div>
-            <h2>Source Reports</h2>
-            <ul className="footer-links" style={{ fontSize: '0.85rem', color: '#b7c4c4' }}>
-              <li>Literati Report 2025-26.docx (Apr 2025 – Apr 2026)</li>
-              <li>LITFEST 2.0 REPORT.docx (Mar 2026 – Apr 2027)</li>
-              <li style={{ marginTop: '0.35rem', color: '#9ab0b0' }}>
-                Unpublished details are transparently marked “Data unavailable”.
+               <li>
+                <a href="#mun" onClick={(e) => go(e, 'mun')}>
+                  MUN
+                </a>
               </li>
             </ul>
           </div>
@@ -63,7 +57,6 @@ export function Footer({ onNavigate }: FooterProps) {
 
         <div className="footer-bottom">
           <span>© Literati — National Institute of Technology Raipur</span>
-          <span>Frontend Archive · Compiled strictly from official club reports</span>
         </div>
       </div>
     </footer>

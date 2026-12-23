@@ -22,9 +22,7 @@ export function TeamPage() {
           <span className="eyebrow eyebrow-light">People &amp; Leadership</span>
           <h1>Our Team</h1>
           <p>
-            Faculty advisors, named student coordinators, and the NITRRMUN ’26 Executive Board documented
-            across <strong>Literati Report 2025-26.docx</strong> and{' '}
-            <strong>LITFEST 2.0 REPORT.docx</strong>.
+            Faculty advisors, named student coordinators, and the NITRRMUN ’26 Executive Board
           </p>
         </div>
       </section>
@@ -55,10 +53,10 @@ export function TeamPage() {
       <section className="page-section page-section-alt">
         <div className="container">
           <div className="section-header">
-            <span className="eyebrow">Named in Reports</span>
+            <span className="eyebrow">Student Leadership</span>
             <h2 className="section-title">Student Coordinators &amp; Event Leads</h2>
             <p className="section-desc">
-              Only student office-bearers explicitly named in the attached reports are listed below.
+              Meet the student coordinators and event leads who help bring Literati&apos;s activities to life.
             </p>
           </div>
           <div className="team-grid">
@@ -80,7 +78,7 @@ export function TeamPage() {
             <h3 style={{ fontSize: '1.5rem', marginBottom: '0.75rem' }}>
               Full Committee Member Roster (Overall / Head / Core Coordinators, Executives &amp; Volunteers)
             </h3>
-            <DataUnavailable note="The reports reference Overall Coordinators, Head Coordinators, Core Coordinators, Executives, Volunteers, and the NITRRMUN '26 Secretariat as groups, without publishing full member name lists, branch details, or photographs." />
+            <DataUnavailable note="Names, branch details, and photographs for the remaining committee roles are not currently available." />
           </div>
         </div>
       </section>

@@ -60,9 +60,8 @@ export function EventsPage({ activeCategory, onCategoryChange, onPreviewImage }:
           <span className="eyebrow eyebrow-light">Club Calendar &amp; Archive</span>
           <h1>Events &amp; Initiatives</h1>
           <p>
-            Compiled directly from <strong>Literati Report 2025-26.docx</strong> and{' '}
-            <strong>LITFEST 2.0 REPORT.docx</strong>. Any component or winner list not recorded in those
-            documents is explicitly marked <strong>Data unavailable</strong>.
+            Explore Literati&apos;s events, creative initiatives, and opportunities to connect through
+            literature and dialogue.
           </p>
         </div>
       </section>
@@ -136,7 +135,6 @@ export function EventsPage({ activeCategory, onCategoryChange, onPreviewImage }:
 
                   <div className="event-card-head">
                     <div style={{ display: 'flex', flexWrap: 'wrap', gap: '0.4rem' }}>
-                      <span className="badge">{item.source}</span>
                       {item.cadence && <span className="badge badge-muted">{item.cadence}</span>}
                     </div>
                     <h3 className="event-card-title">{item.title}</h3>
@@ -174,9 +172,6 @@ export function EventsPage({ activeCategory, onCategoryChange, onPreviewImage }:
               <div className="showcase-card">
                 <div className="showcase-card-top">
                   <div>
-                    <span className="badge badge-muted" style={{ marginBottom: '0.45rem' }}>
-                      Also Documented in {EXTRA_ONLINE_INITIATIVE.source}
-                    </span>
                     <h3>{EXTRA_ONLINE_INITIATIVE.title}</h3>
                     <p style={{ fontSize: '0.88rem', color: 'var(--teal-dark)', fontWeight: 600 }}>
                       {EXTRA_ONLINE_INITIATIVE.subtitle} · {EXTRA_ONLINE_INITIATIVE.cadence}
@@ -243,9 +238,6 @@ export function EventsPage({ activeCategory, onCategoryChange, onPreviewImage }:
             <article className="showcase-card">
               <div className="showcase-card-top">
                 <div>
-                  <span className="badge" style={{ marginBottom: '0.45rem' }}>
-                    {selectedSession.source}
-                  </span>
                   <h3>{selectedSession.title}</h3>
                   <div className="event-meta" style={{ marginTop: '0.5rem' }}>
                     <span>
@@ -400,7 +392,7 @@ export function EventsPage({ activeCategory, onCategoryChange, onPreviewImage }:
               <h2 className="section-title">Mini Events</h2>
               <p className="section-desc">
                 Year-round competitions, community drives, author interactions, and creative challenges
-                organized across both annual report cycles.
+                organized throughout the year.
               </p>
             </div>
 
@@ -412,7 +404,7 @@ export function EventsPage({ activeCategory, onCategoryChange, onPreviewImage }:
                       <h3>{item.title}</h3>
                       {item.editions.length > 1 && (
                         <span className="badge" style={{ marginTop: '0.45rem' }}>
-                          {item.editions.length} documented editions
+                          {item.editions.length} editions
                         </span>
                       )}
                     </div>
@@ -438,7 +430,6 @@ export function EventsPage({ activeCategory, onCategoryChange, onPreviewImage }:
                         >
                           <div style={{ display: 'flex', flexWrap: 'wrap', gap: '0.45rem', alignItems: 'center' }}>
                             <span className="badge badge-dark">{ed.label}</span>
-                            <span className="badge">{ed.source}</span>
                             {ed.collaboration && (
                               <span className="badge badge-muted">In collab with {ed.collaboration}</span>
                             )}
@@ -544,13 +535,9 @@ export function EventsPage({ activeCategory, onCategoryChange, onPreviewImage }:
                 </article>
               ))}
 
-              {/* Additional documented Swell Community collaboration */}
               <article className="showcase-card">
                 <div className="showcase-card-top">
                   <div>
-                    <span className="badge badge-muted" style={{ marginBottom: '0.45rem' }}>
-                      Additional Collaboration in Literati Report 2025-26
-                    </span>
                     <h3>{EXTRA_MINI_EVENT.title}</h3>
                   </div>
                 </div>
@@ -651,9 +638,6 @@ export function EventsPage({ activeCategory, onCategoryChange, onPreviewImage }:
               <div className="showcase-card" style={{ marginBottom: '1.5rem' }}>
                 <div className="showcase-card-top">
                   <div>
-                    <span className="badge badge-dark" style={{ marginBottom: '0.45rem' }}>
-                      LITFEST 2.0 REPORT.docx
-                    </span>
                     <h3>{LITFEST_META.litfest2.title}</h3>
                     <div className="event-meta" style={{ marginTop: '0.45rem' }}>
                       <span>
@@ -688,9 +672,6 @@ export function EventsPage({ activeCategory, onCategoryChange, onPreviewImage }:
               <div className="showcase-card" style={{ marginBottom: '2rem' }}>
                 <div className="showcase-card-top">
                   <div>
-                    <span className="badge" style={{ marginBottom: '0.45rem' }}>
-                      Literati Report 2025-26.docx
-                    </span>
                     <h3>{LITFEST_META.litfest1.title}</h3>
                     <div className="event-meta" style={{ marginTop: '0.45rem' }}>
                       <span>

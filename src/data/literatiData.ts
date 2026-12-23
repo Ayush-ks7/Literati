@@ -120,27 +120,12 @@ export const CLUB_INFO = {
   name: 'Literati',
   tagline: 'The Official Literary Committee of NIT Raipur',
   institute: 'National Institute of Technology Raipur',
-  reportYears: '2025–2026 & 2026–2027',
   missionLead:
     'Literati serves as a vibrant platform for students to explore and cultivate their literary flair through a wide array of creative, intellectual, and cultural engagements. Rooted in the spirit of expression and critical thought, the committee envisions building a campus culture that values the power of words spoken or written and encourages a literary temperament.',
   missionSecondary:
     'In today’s competitive job environment, strong communication skills, analytical thinking, ethical clarity, and cultural literacy are no longer optional but are essential. Our engagements blend reading, writing, dialogue, design, and community work in ways that directly align with holistic student development.',
   signatureQuote:
     'To sharpen communication skills, foster a diplomatic culture, and provide holistic grooming—whether in placement interviews, team discussions, leadership roles, or simply navigating life with empathy and clarity.',
-  sourceReports: [
-    {
-      file: 'Literati Report 2025-26.docx',
-      label: 'Annual Report | April 2025 to April 2026',
-      covers:
-        'Online Presence (including Deshaj & Campus Chronicles), Readers’ Rendezvous Sessions 4–6 & 10, Book Donation Drive, Author Interaction, Izmirli Review, Painting, Essay Writing, Spell Bee 2.0, Design-O-Mania 2.0, LITFEST 2026 (“Jungle Karma”), and Shilpi 9th Edition.',
-    },
-    {
-      file: 'LITFEST 2.0 REPORT.docx',
-      label: 'Annual Report | March 2026 to April 2027',
-      covers:
-        'Online Presence, Readers’ Rendezvous Session 10 & LitFest Special Edition, Spell Bee 3.0, Essay Writing (2026), LITFEST 2.0 (“Blue Pulse” — 29 Oct to 2 Nov 2026), NITRRMUN 2.0, Abyssal Tribunal, Literary Marathon, and Shilpi 10th Edition (“Jungle Karma”).',
-    },
-  ],
 };
 
 export const ONLINE_PRESENCE: OnlineInitiative[] = [
@@ -163,7 +148,7 @@ export const ONLINE_PRESENCE: OnlineInitiative[] = [
       {
         src: 'images/deshaj-2.jpg',
         alt: 'Deshaj regional literature series graphic 2',
-        caption: 'Deshaj — Edition feature from Literati Report 2025-26',
+        caption: 'Deshaj — Regional literature edition feature',
         orientation: 'portrait',
         contain: true,
       },
@@ -187,8 +172,8 @@ export const ONLINE_PRESENCE: OnlineInitiative[] = [
       },
       {
         src: 'images/wvr-2.png',
-        alt: 'Weekly Vital Read feature from LITFEST 2.0 report',
-        caption: 'Weekly Vital Read (WVR) — 2026–27 Report Edition',
+        alt: 'Weekly Vital Read feature',
+        caption: 'Weekly Vital Read (WVR) — Sunday book review',
         orientation: 'portrait',
         contain: true,
       },
@@ -229,8 +214,8 @@ export const ONLINE_PRESENCE: OnlineInitiative[] = [
       },
       {
         src: 'images/wotd-2.png',
-        alt: 'Word of the Day post from LITFEST 2.0 report',
-        caption: 'Word of the Day (WOTD) — 2026–27 Report Edition',
+        alt: 'Word of the Day post',
+        caption: 'Word of the Day (WOTD)',
         orientation: 'portrait',
         contain: true,
       },
@@ -260,8 +245,8 @@ export const ONLINE_PRESENCE: OnlineInitiative[] = [
       },
       {
         src: 'images/festival-3.png',
-        alt: 'Festival greeting insight from LITFEST 2.0 report',
-        caption: 'Festival Greetings — 2026–27 Report Edition',
+        alt: 'Festival greeting insight',
+        caption: 'Festival Greetings',
         orientation: 'landscape',
         contain: true,
       },
@@ -284,8 +269,8 @@ export const ONLINE_PRESENCE: OnlineInitiative[] = [
       },
       {
         src: 'images/reels-2.png',
-        alt: 'Literati Instagram reel from LITFEST 2.0 report',
-        caption: 'Reels for Engagement — 2026–27 Report Edition',
+        alt: 'Literati Instagram reel',
+        caption: 'Reels for Engagement',
         orientation: 'portrait',
         contain: true,
       },
@@ -327,7 +312,7 @@ export const READERS_SESSIONS: ReadersSession[] = [
   {
     id: 'rr-special',
     title: 'LitFest Special Edition',
-    date: 'Date unavailable in report',
+    date: 'Date unavailable',
     summary:
       'The LitFest Special Edition of Readers’ Rendezvous witnessed its highest-ever participation, bringing together 25 enthusiastic readers for an engaging exchange of books, ideas, and perspectives. The gathering was further enriched by the participation of three research scholars, whose contributions added depth to the discussions.',
     attendanceNote: '25 readers, including 3 research scholars (Highest-ever participation)',
@@ -588,7 +573,7 @@ export const MINI_EVENTS: MiniEventItem[] = [
     title: 'Swell Podcast',
     dataUnavailable: true,
     dataUnavailableNote:
-      'Neither "Literati Report 2025-26.docx" nor "LITFEST 2.0 REPORT.docx" contains details for a Swell Podcast. The reports only mention Swell Community collaborations (Book Donation Drive, Author Interaction, and Izmirli Pre-Launch Critical Review).',
+      'Details for a Swell Podcast are not available. Swell Community collaborations include the Book Donation Drive, Author Interaction, and Izmirli Pre-Launch Critical Review.',
     editions: [],
   },
   {
@@ -671,7 +656,7 @@ export const MINI_EVENTS: MiniEventItem[] = [
         attendees: 'Dr. Sanjay Kumar (PIC), Dr. Y. Vijay Babu, Dr. Chetna Sharma Rajput, Coordinators, Executives & Participants',
         summary:
           'Participants were provided with painting equipment and sheets of paper as participation tokens. Painting began at 4:45 PM and halted at 5:40 PM (with an extension until 5:45 PM). First, second, and third place awards and certificates were later presented during the Swachhta hi Seva event on 22 September 2025.',
-        winnersNote: 'Winner names: Data unavailable in report.',
+        winnersNote: 'Winner names are unavailable.',
         images: [
           { src: 'images/painting-1.jpeg', alt: 'Painting Competition Har Ghar Tiranga 2025', caption: 'Painting Competition — 14th August 2025 (33 participants)' },
         ],
@@ -696,13 +681,13 @@ export const MINI_EVENTS: MiniEventItem[] = [
           { title: 'Round 2', content: 'Mix of rapid-fire questioning, traditional dictated spell-writing, and an audience round on literature, vocabulary, and general knowledge.' },
           { title: 'Round 3', content: 'Classic oral Spell Bee finale on stage based solely on pronunciation. Addressed by Director Dr. N. V. Ramana Rao.' },
         ],
-        winnersNote: 'Top 3 and audience prizes awarded; winner names: Data unavailable in report.',
+        winnersNote: 'Top 3 and audience prizes awarded; winner names are unavailable.',
         studentImpact: 'Strengthened vocabulary and linguistic confidence, sharpening articulation skills crucial for placements and public speaking.',
         societalImpact: 'Encouraged language appreciation and academic competitiveness within a healthy peer environment.',
         images: [
           { src: 'images/spellbee-3-2.jpg', alt: 'Spell Bee 3.0 photo 1', caption: 'Spell Bee 3.0 — Hira Hall, NIT Raipur', orientation: 'portrait', contain: true },
           { src: 'images/spellbee-3-3.jpg', alt: 'Spell Bee 3.0 photo 2', caption: 'Spell Bee 3.0 — Event moments', orientation: 'portrait', contain: true },
-          { src: 'images/spellbee-3-1.png', alt: 'Spell Bee 3.0 graphic', caption: 'Spell Bee 3.0 — Report image', contain: true },
+          { src: 'images/spellbee-3-1.png', alt: 'Spell Bee 3.0 graphic', caption: 'Spell Bee 3.0', contain: true },
         ],
         source: 'LITFEST 2.0 REPORT',
       },
@@ -714,7 +699,7 @@ export const MINI_EVENTS: MiniEventItem[] = [
         attendees: 'Dr. N. V. Ramana Rao (Director), Dr. Manoj Chopkar (DSW), Dr. Y. Vijay Babu, Dr. Chetna Sharma, Dr. Sanjay Kumar; Chief Guest: Dr. Shoeb Khan',
         summary:
           'Featured Round 1 MCQs & surprise emoji decoding, a speaker session by Dr. Shoeb Khan on stress management & mental well-being, Spell Bee Junior for children from junior classes, Round 2 rapid-fire & dictated spellings, an audience round, and the classic oral finale.',
-        winnersNote: 'Top 3, audience, and Spell Bee Junior prizes awarded; winner names: Data unavailable in report.',
+        winnersNote: 'Top 3, audience, and Spell Bee Junior prizes awarded; winner names are unavailable.',
         studentImpact: 'Strengthened vocabulary and linguistic confidence, sharpening articulation skills crucial for placements and public speaking.',
         societalImpact: 'Encouraged language appreciation and academic competitiveness within a healthy peer environment.',
         images: [
@@ -827,7 +812,7 @@ export const LITFEST_ITEMS: LitfestItem[] = [
         participation: 'Approximately 200–250 students',
         summary:
           'Conducted in a pen-and-paper format, the quiz tested analytical thinking, awareness, and quick decision-making under pressure across General Knowledge, Current Affairs, Literature, Sports, and other fields.',
-        winnersNote: 'Winner names: Data unavailable in report.',
+        winnersNote: 'Winner names are unavailable.',
         studentImpact: 'Strengthened general awareness, analytical reasoning, and competitive aptitude under time constraints.',
         societalImpact: 'Promoted knowledge, culture, intellectual curiosity, and engagement with current affairs.',
         images: [],
@@ -865,7 +850,7 @@ export const LITFEST_ITEMS: LitfestItem[] = [
         venue: 'IT Classroom',
         summary:
           'An engaging, timed storytelling competition that challenged participants to transform spontaneous ideas and dynamic prompts into compelling original narratives within a limited timeframe, experimenting across genres, characters, settings, and plotlines.',
-        winnersNote: 'Winner names: Data unavailable in report.',
+        winnersNote: 'Winner names are unavailable.',
         studentImpact: 'Strengthened creative and critical thinking, narrative structuring, vocabulary, spontaneity, and presentation skills.',
         societalImpact: 'Promoted storytelling as an accessible medium of expression, communication, and cultural exchange.',
         images: [],
@@ -960,7 +945,7 @@ export const LITFEST_ITEMS: LitfestItem[] = [
         bullets: [
           'Evaluation criteria: Creativity, originality, vocabulary, emotional impact, theme & relevance, structure, flow, rhythm, and overall impression.',
         ],
-        winnersNote: 'Winner names: Data unavailable in report.',
+        winnersNote: 'Winner names are unavailable.',
         images: [],
         source: 'LITFEST 2.0 REPORT',
       },
@@ -1002,7 +987,7 @@ export const LITFEST_ITEMS: LitfestItem[] = [
           { number: 'Station 4', title: 'Title Decoder', description: 'Unscramble scrambled names of books and films.' },
           { number: 'Station 5', title: 'Speed Reading & Recall', description: 'Read a short passage and answer factual questions from memory.' },
         ],
-        winnersNote: 'Winner names: Data unavailable in report.',
+        winnersNote: 'Winner names are unavailable.',
         images: [
           { src: 'images/marathon2-1.jpg', alt: 'Literary Marathon station 1', caption: 'Literary Marathon — 2nd Nov 2026' },
           { src: 'images/marathon2-2.jpg', alt: 'Literary Marathon station 2', caption: 'PPT Hall stations' },
@@ -1104,7 +1089,7 @@ export const LITFEST_ITEMS: LitfestItem[] = [
             chairs: 'Speaker: Shlok Jha · Deputy Speaker: Kritarth Karambelakar',
           },
         ],
-        winnersNote: 'Award / Best Delegate names: Data unavailable in report.',
+        winnersNote: 'Award / Best Delegate names are unavailable.',
         studentImpact: 'Developed diplomatic skills, negotiation techniques, policy understanding, public speaking, and structured argumentation.',
         societalImpact: 'Participation from 3+ schools and multiple colleges, enabling inter-institutional networking and civic engagement.',
         images: [
@@ -1224,19 +1209,19 @@ export const TEAM_MEMBERS: TeamMember[] = [
   {
     name: 'Dr. Sanjay Kumar',
     role: 'Professor In-Charge, Literati',
-    context: 'Referenced across Literati Report 2025-26 & LITFEST 2.0 Report',
+    context: 'Faculty advisor to Literati',
     group: 'faculty',
   },
   {
     name: 'Dr. Y. Vijay Babu',
     role: 'Faculty In-Charge, Literati',
-    context: 'Referenced across Literati Report 2025-26 & LITFEST 2.0 Report',
+    context: 'Faculty advisor to Literati',
     group: 'faculty',
   },
   {
     name: 'Dr. Chetna Sharma Rajput',
     role: 'Faculty In-Charge, Literati',
-    context: 'Referenced across Literati Report 2025-26 & LITFEST 2.0 Report',
+    context: 'Faculty advisor to Literati',
     group: 'faculty',
   },
   // Named Student Coordinators & Event Leads
@@ -1449,13 +1434,13 @@ export const HALL_OF_FAME_ENTRIES: HallOfFameEntry[] = [
 
 export const UNLISTED_HOF_EVENTS = [
   { event: 'Painting Competition (Har Ghar Tiranga)', edition: '14th August 2025', detail: '1st, 2nd & 3rd awards presented on 22 Sep 2025' },
-  { event: 'Essay Writing — Swachhta hi Seva / Samriddhi', edition: 'Sep 2025 & Sep 2026', detail: 'Results not recorded in report' },
-  { event: 'Essay Writing — Vigilance Awareness (2026)', edition: '27th October 2026', detail: 'Results not recorded in report' },
+  { event: 'Essay Writing — Swachhta hi Seva / Samriddhi', edition: 'Sep 2025 & Sep 2026', detail: 'Winner details unavailable' },
+  { event: 'Essay Writing — Vigilance Awareness (2026)', edition: '27th October 2026', detail: 'Winner details unavailable' },
   { event: 'Spell Bee 2.0 & Spell Bee 3.0', edition: 'Nov 2025 & Sep 2026', detail: 'Top 3 & audience prizes awarded; names not listed' },
-  { event: 'Literary Quiz & The Hindu Quiz', edition: 'Feb 2026 & Oct 2026', detail: 'Results not recorded in report' },
-  { event: 'Story Forge', edition: 'Feb 2026 & Oct 2026', detail: 'Results not recorded in report' },
-  { event: 'Poetry Slam', edition: 'Feb 2026 & Oct 2026', detail: 'Results not recorded in report' },
-  { event: 'Literary Marathon', edition: 'Feb 2026 & Nov 2026', detail: 'Results not recorded in report' },
-  { event: 'MUN & NITRRMUN 2.0', edition: 'Feb 2026 & Nov 2026', detail: 'Best Delegate / awards not recorded in report' },
+  { event: 'Literary Quiz & The Hindu Quiz', edition: 'Feb 2026 & Oct 2026', detail: 'Winner details unavailable' },
+  { event: 'Story Forge', edition: 'Feb 2026 & Oct 2026', detail: 'Winner details unavailable' },
+  { event: 'Poetry Slam', edition: 'Feb 2026 & Oct 2026', detail: 'Winner details unavailable' },
+  { event: 'Literary Marathon', edition: 'Feb 2026 & Nov 2026', detail: 'Winner details unavailable' },
+  { event: 'MUN & NITRRMUN 2.0', edition: 'Feb 2026 & Nov 2026', detail: 'Best Delegate / award details unavailable' },
 ];
 
