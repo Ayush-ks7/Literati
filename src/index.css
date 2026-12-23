@@ -1394,6 +1394,276 @@ button {
   color: var(--charcoal-muted);
 }
 
+.mun-page {
+  --mun-ink: #131b2b;
+  --mun-navy: #2f4a63;
+  --mun-blue: #5b91a3;
+  --mun-mint: #cfeae0;
+  background: var(--mun-ink);
+  color: var(--mun-mint);
+}
+
+.mun-page .page-section {
+  background: var(--mun-ink);
+}
+
+.mun-page h2,
+.mun-page h3,
+.mun-page h4 {
+  color: var(--mun-mint);
+}
+
+.mun-page p,
+.mun-page .section-desc,
+.mun-page .mun-recap-grid dd {
+  color: var(--mun-mint);
+}
+
+.mun-page .detail-list {
+  color: var(--mun-mint);
+}
+
+.mun-page .eyebrow {
+  color: var(--mun-mint);
+}
+
+.mun-hero {
+  background: var(--mun-ink);
+  color: var(--mun-mint);
+  padding-block: clamp(3rem, 7vw, 5rem);
+  border-bottom: 3px solid var(--mun-blue);
+}
+
+.mun-hero-inner {
+  display: grid;
+  grid-template-columns: 8rem 1fr;
+  align-items: center;
+  gap: 2rem;
+}
+
+.mun-hero h1,
+.mun-hero p,
+.mun-hero strong {
+  color: var(--mun-mint);
+}
+
+.mun-hero .eyebrow {
+  color: var(--mun-blue);
+  font-family: 'Playwrite IT Trad', cursive;
+}
+
+.mun-hero h1 {
+  font-family: 'Bungee Inline', var(--font-display);
+  font-size: clamp(2rem, 4vw, 3.75rem);
+  letter-spacing: 0.02em;
+  margin-block: 0.4rem 0.75rem;
+}
+
+.mun-hero p {
+  max-inline-size: 48rem;
+  color: var(--mun-mint);
+}
+
+.mun-emblem {
+  width: 8rem;
+  aspect-ratio: 1;
+  border: 3px solid var(--mun-blue);
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  font-family: var(--font-display);
+  font-size: 2rem;
+  font-weight: 700;
+  color: var(--mun-mint);
+}
+
+.mun-intro {
+  display: grid;
+  grid-template-columns: 1.25fr 0.75fr;
+  gap: 2rem;
+  align-items: stretch;
+}
+
+.mun-theme-card {
+  background: var(--mun-navy);
+  color: var(--mun-mint);
+  border-radius: var(--radius-lg);
+  padding: 1.5rem;
+  align-self: start;
+}
+
+.mun-theme-card h3,
+.mun-theme-card p {
+  color: var(--mun-mint);
+}
+
+.mun-theme-card h3 {
+  margin-block: 0.75rem 0.4rem;
+}
+
+.mun-committee-card {
+  background: var(--mun-navy);
+  border-color: var(--mun-blue);
+  border-inline-start-color: var(--mun-blue);
+  grid-template-columns: 5.5rem 1fr;
+  align-items: start;
+}
+
+.mun-committee-card .badge {
+  background: var(--mun-navy);
+  color: var(--mun-mint);
+}
+
+.mun-committee-card img {
+  width: 5.5rem;
+  height: 5.5rem;
+  object-fit: cover;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--mun-navy);
+  background: white;
+}
+
+.mun-committee-card h3 {
+  margin-block: 0.65rem 0.35rem;
+}
+
+.mun-resources {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1rem;
+  margin-block-start: 2.5rem;
+}
+
+.mun-resources article,
+.mun-recap-grid article {
+  background: var(--mun-navy);
+  border: 1px solid var(--mun-blue);
+  border-radius: var(--radius-md);
+  padding: 1.25rem;
+}
+
+.mun-resources h4 {
+  margin-block: 1rem 0.2rem;
+  color: var(--mun-mint);
+}
+
+.mun-resources p {
+  color: var(--mun-mint);
+}
+
+.mun-programme {
+  list-style: none;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(130px, 1fr));
+  gap: 0.5rem;
+  margin: 1.25rem 0 0;
+  padding: 0;
+}
+
+.mun-programme li {
+  background: var(--mun-navy);
+  color: var(--mun-mint);
+  padding: 0.8rem 1rem;
+  border-radius: var(--radius-sm);
+  font-weight: 700;
+  text-align: center;
+}
+
+.mun-recap {
+  margin-block-start: 4rem;
+  padding-block-start: 2.5rem;
+  border-block-start: 1px solid var(--mun-blue);
+}
+
+.mun-facts {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 0.75rem;
+  margin-block: 1.5rem 1.25rem;
+}
+
+.mun-facts div {
+  background: var(--mun-navy);
+  color: var(--mun-mint);
+  border-radius: var(--radius-md);
+  padding: 1rem;
+  display: grid;
+  gap: 0.5rem;
+}
+
+.mun-facts b {
+  font-family: var(--font-display);
+  font-size: 1.05rem;
+}
+
+.mun-recap-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1rem;
+}
+
+.mun-recap-grid dl {
+  margin: 0;
+}
+
+.mun-recap-grid dl div {
+  padding-block: 0.75rem;
+  border-block-start: 1px solid var(--mun-blue);
+}
+
+.mun-recap-grid dt {
+  color: var(--mun-mint);
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: 1.1rem;
+}
+
+.mun-recap-grid dd {
+  margin: 0.25rem 0 0;
+  color: var(--mun-mint);
+  font-size: 0.9rem;
+}
+
+@media (max-width: 800px) {
+  .mun-hero-inner,
+  .mun-intro,
+  .mun-resources,
+  .mun-recap-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .mun-hero-inner {
+    grid-template-columns: 6rem 1fr;
+  }
+
+  .mun-emblem {
+    width: 6rem;
+  }
+
+  .mun-facts {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 520px) {
+  .mun-hero-inner {
+    grid-template-columns: 1fr;
+  }
+
+  .mun-facts {
+    grid-template-columns: 1fr;
+  }
+
+  .mun-committee-card {
+    grid-template-columns: 4.5rem 1fr;
+  }
+
+  .mun-committee-card img {
+    width: 4.5rem;
+    height: 4.5rem;
+  }
+}
+
 /* Hall of Fame */
 .hof-event-grid {
   display: grid;
@@ -1494,6 +1764,193 @@ button {
   font-size: 0.82rem;
   color: var(--charcoal-muted);
   margin-block-start: 0.15rem;
+}
+
+.hof-page {
+  --hof-primary: #0b1120;
+  --hof-secondary: #151f32;
+  --hof-gold: #d4af37;
+  --hof-champagne: #f3dfa2;
+  --hof-text: #f8fafc;
+  --hof-muted: #94a3b8;
+  --hof-border: #66552b;
+  background: var(--hof-primary);
+  color: var(--hof-text);
+  font-family: Inter, var(--font-sans);
+}
+
+.hof-page .page-hero {
+  background: var(--hof-secondary);
+  color: var(--hof-text);
+  border-block-end-color: var(--hof-gold);
+}
+
+.hof-page .page-hero h1 {
+  color: var(--hof-text);
+  font-family: Cinzel, Georgia, serif;
+}
+
+.hof-page .page-section {
+  background: var(--hof-primary);
+  color: var(--hof-text);
+}
+
+.hof-page .page-section-alt {
+  background: var(--hof-secondary);
+  border-block-color: var(--hof-border);
+}
+
+.hof-page h2,
+.hof-page h3,
+.hof-page h4 {
+  color: var(--hof-text);
+  font-family: Cinzel, Georgia, serif;
+}
+
+.hof-page .section-title {
+  color: var(--hof-text);
+}
+
+.hof-page .section-desc {
+  color: var(--hof-muted);
+}
+
+.hof-page .eyebrow {
+  color: var(--hof-gold);
+}
+
+.hof-page .badge {
+  background: var(--hof-secondary);
+  color: var(--hof-champagne);
+  border-color: var(--hof-border);
+}
+
+.hof-page .badge-muted {
+  background: var(--hof-primary);
+  color: var(--hof-muted);
+}
+
+.hof-page .badge-outline-light {
+  background: transparent;
+  color: var(--hof-champagne);
+  border-color: var(--hof-gold);
+}
+
+.hof-page .hof-card {
+  background: var(--hof-secondary);
+  border-color: var(--hof-border);
+  border-block-start-color: var(--hof-gold);
+  box-shadow: 0 10px 28px rgb(0 0 0 / 0.22);
+}
+
+.hof-page .hof-card-head {
+  background: var(--hof-secondary);
+  border-block-end: 1px solid var(--hof-border);
+}
+
+.hof-page .hof-card-head h3 {
+  color: var(--hof-champagne);
+  font-family: 'Playfair Display', Georgia, serif;
+}
+
+.hof-page .hof-card-head p {
+  color: var(--hof-muted);
+}
+
+.hof-page .winner-list {
+  background: var(--hof-primary);
+}
+
+.hof-page .winner-row {
+  border-block-end-color: var(--hof-border);
+}
+
+.hof-page .rank-badge {
+  background: var(--hof-secondary);
+  color: var(--hof-champagne);
+  border-color: var(--hof-border);
+  font-family: Montserrat, var(--font-sans);
+}
+
+.hof-page .rank-1 {
+  background: var(--hof-gold);
+  color: var(--hof-primary);
+  border-color: var(--hof-gold);
+}
+
+.hof-page .rank-2 {
+  background: var(--hof-champagne);
+  color: var(--hof-primary);
+  border-color: var(--hof-champagne);
+}
+
+.hof-page .rank-3 {
+  background: var(--hof-secondary);
+  color: var(--hof-champagne);
+  border-color: var(--hof-gold);
+}
+
+.hof-page .winner-name {
+  color: var(--hof-text);
+  font-family: Montserrat, var(--font-sans);
+  font-weight: 600;
+}
+
+.hof-page .winner-meta {
+  color: var(--hof-muted);
+}
+
+.hof-page .hof-note {
+  margin-block-start: auto;
+  padding: 0.7rem 1.35rem;
+  background: var(--hof-secondary);
+  border-block-start: 1px solid var(--hof-border);
+  color: var(--hof-muted);
+  font-size: 0.78rem;
+}
+
+.hof-page .shilpi-cover {
+  background: var(--hof-primary);
+  border-color: var(--hof-border);
+}
+
+.hof-page .shilpi-cover:hover {
+  border-color: var(--hof-gold);
+}
+
+.hof-page .table-wrap {
+  background: var(--hof-secondary);
+  border-color: var(--hof-border);
+}
+
+.hof-page .data-table {
+  color: var(--hof-text);
+}
+
+.hof-page .data-table caption {
+  color: var(--hof-champagne);
+  background: var(--hof-secondary);
+  border-block-end-color: var(--hof-border);
+}
+
+.hof-page .data-table th,
+.hof-page .data-table td {
+  border-block-end-color: var(--hof-border);
+}
+
+.hof-page .data-table thead th {
+  color: var(--hof-champagne);
+  background: var(--hof-primary);
+}
+
+.hof-page .data-table tbody tr:hover {
+  background: var(--hof-secondary);
+}
+
+.hof-page .data-unavailable-inline {
+  background: var(--hof-secondary);
+  color: var(--hof-muted);
+  border-color: var(--hof-border);
 }
 
 /* Shilpi Split */

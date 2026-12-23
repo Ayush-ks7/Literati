@@ -12,24 +12,18 @@ interface HallOfFamePageProps {
 
 export function HallOfFamePage({ onPreviewImage }: HallOfFamePageProps) {
   return (
-    <>
+    <div className="hof-page">
       <section className="page-hero">
         <div className="container">
           <span className="eyebrow eyebrow-light">Honour Roll</span>
           <h1>Hall of Fame</h1>
-          <p>
-            Every confirmed winner and awardee recorded across{' '}
-            <strong>Literati Report 2025-26.docx</strong> and{' '}
-            <strong>LITFEST 2.0 REPORT.docx</strong>. Events whose results were not printed in the reports
-            are listed transparently below as <strong>Data unavailable</strong>.
-          </p>
         </div>
       </section>
 
       <section className="page-section">
         <div className="container">
           <div className="section-header">
-            <span className="eyebrow">Confirmed Winners</span>
+            <span className="eyebrow"> Winners</span>
             <h2 className="section-title">Champions &amp; Awardees</h2>
           </div>
 
@@ -39,7 +33,7 @@ export function HallOfFamePage({ onPreviewImage }: HallOfFamePageProps) {
                 <div className="hof-card-head">
                   <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', gap: '0.5rem' }}>
                     <span className="badge badge-outline-light">{entry.date}</span>
-                    <Trophy size={18} aria-hidden="true" color="#b7dede" />
+                    <Trophy size={18} aria-hidden="true" color="#D4AF37" />
                   </div>
                   <h3>{entry.event}</h3>
                   <p>{entry.edition}</p>
@@ -57,18 +51,11 @@ export function HallOfFamePage({ onPreviewImage }: HallOfFamePageProps) {
                   ))}
                 </ul>
 
-                {(entry.note || entry.source) && (
+                {entry.note && (
                   <div
-                    style={{
-                      padding: '0.7rem 1.35rem',
-                      background: 'var(--ivory-deep)',
-                      borderTop: '1px solid var(--rule)',
-                      fontSize: '0.78rem',
-                      color: 'var(--charcoal-muted)',
-                      marginTop: 'auto',
-                    }}
+                    className="hof-note"
                   >
-                    {entry.note ? `${entry.note} · ` : ''}Source: {entry.source}
+                    {entry.note}
                   </div>
                 )}
               </article>
@@ -119,15 +106,15 @@ export function HallOfFamePage({ onPreviewImage }: HallOfFamePageProps) {
         </div>
       </section>
 
-      {/* Transparent Archive of Unlisted Event Winners */}
+      {/* Events awaiting winner details */}
       <section className="page-section">
         <div className="container">
           <div className="section-header">
-            <span className="eyebrow">Archive Status</span>
+            <span className="eyebrow">Results</span>
             <h2 className="section-title">Events Without Published Winner Lists</h2>
             <p className="section-desc">
-              To avoid adding placeholder or dummy names, the following competitions from the reports are
-              marked <strong>Data unavailable</strong> until official result sheets are provided.
+              To avoid adding placeholder or dummy names, winner details for these competitions are currently
+              <strong> unavailable</strong>.
             </p>
           </div>
 
@@ -138,7 +125,7 @@ export function HallOfFamePage({ onPreviewImage }: HallOfFamePageProps) {
                 <tr>
                   <th scope="col">Competition</th>
                   <th scope="col">Edition / Date</th>
-                  <th scope="col">Report Note</th>
+                  <th scope="col">Details</th>
                   <th scope="col">Winners</th>
                 </tr>
               </thead>
@@ -160,7 +147,7 @@ export function HallOfFamePage({ onPreviewImage }: HallOfFamePageProps) {
           </div>
         </div>
       </section>
-    </>
+    </div>
   );
 }
 

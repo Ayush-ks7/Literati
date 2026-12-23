@@ -6,11 +6,13 @@ import { HomePage } from './pages/HomePage';
 import { EventsPage, type EventCategory } from './pages/EventsPage';
 import { TeamPage } from './pages/TeamPage';
 import { HallOfFamePage } from './pages/HallOfFamePage';
+import { MunPage } from './pages/mun';
 import type { GalleryImage } from './data/literatiData';
 
 const PAGE_TITLES: Record<PageRoute, string> = {
   home: 'Home | Literati — NIT Raipur',
   events: 'Events | Literati — NIT Raipur',
+  mun: 'NITRRMUN | Literati — NIT Raipur',
   team: 'Our Team | Literati — NIT Raipur',
   'hall-of-fame': 'Hall of Fame | Literati — NIT Raipur',
 };
@@ -22,6 +24,7 @@ function parseHashRoute(): { page: PageRoute; category?: EventCategory } {
   if (hash === 'events/readers') return { page: 'events', category: 'readers' };
   if (hash === 'events/mini') return { page: 'events', category: 'mini' };
   if (hash === 'events/litfest') return { page: 'events', category: 'litfest' };
+  if (hash === 'mun') return { page: 'mun' };
   if (hash === 'team') return { page: 'team' };
   if (hash === 'hall-of-fame') return { page: 'hall-of-fame' };
   return { page: 'home' };
@@ -84,6 +87,7 @@ export function App() {
             onPreviewImage={setLightboxImage}
           />
         )}
+        {currentPage === 'mun' && <MunPage />}
         {currentPage === 'team' && <TeamPage />}
         {currentPage === 'hall-of-fame' && <HallOfFamePage onPreviewImage={setLightboxImage} />}
       </main>
