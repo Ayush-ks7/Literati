@@ -1,4 +1,5 @@
 import {
+  ArrowUpRight,
   BookOpen,
   Calendar,
   Clock,
@@ -75,6 +76,65 @@ export function LitfestSectionCard({
         <p className="sb-body-text" style={{ fontWeight: 700, marginBottom: '1rem' }}>
           {item.subtitle}
         </p>
+      )}
+
+      {item.id === 'mun' && (
+        <div
+          style={{
+            display: 'flex',
+            flexWrap: 'wrap',
+            alignItems: 'center',
+            justifyContent: 'space-between',
+            gap: '1rem',
+            padding: '1rem 1.25rem',
+            marginBottom: '1.35rem',
+            borderRadius: '8px',
+            background: 'linear-gradient(135deg, #0b1d3a 0%, #143663 100%)',
+            color: '#f8fbff',
+            borderLeft: '5px solid #d4af37',
+            boxShadow: '0 6px 16px rgb(11 29 58 / 0.2)',
+          }}
+        >
+          <div style={{ display: 'grid', gap: '0.2rem' }}>
+            <span
+              style={{
+                fontSize: '0.72rem',
+                fontWeight: 700,
+                textTransform: 'uppercase',
+                letterSpacing: '0.16em',
+                color: '#f6e3a4',
+              }}
+            >
+              Diplomatic Conference · Official Portal
+            </span>
+            <strong style={{ fontFamily: 'var(--sb-font-display)', fontSize: '1.45rem' }}>
+              NITRR Model United Nations — Secretariat &amp; Archives
+            </strong>
+          </div>
+
+          <a
+            href="https://nitrrmun.in/"
+            target="_blank"
+            rel="noopener noreferrer"
+            style={{
+              display: 'inline-flex',
+              alignItems: 'center',
+              gap: '0.45rem',
+              padding: '0.55rem 1.1rem',
+              borderRadius: '6px',
+              background: '#f6e3a4',
+              color: '#0b1d3a',
+              fontWeight: 700,
+              fontSize: '0.92rem',
+              textDecoration: 'none',
+              boxShadow: '0 3px 8px rgb(0 0 0 / 0.2)',
+            }}
+          >
+            <Globe size={16} aria-hidden="true" />
+            <span>Visit nitrrmun.in</span>
+            <ArrowUpRight size={15} aria-hidden="true" />
+          </a>
+        </div>
       )}
 
       {visibleEditions.map((ed) => (

@@ -1,7 +1,7 @@
 import { useRef, useState } from 'react';
 import { Calendar, Clock, Info, MapPin, Users } from 'lucide-react';
 import {
-  EXTRA_MINI_EVENT,
+  EXTRA_MINI_EVENT, 
   EXTRA_ONLINE_INITIATIVE,
   LITFEST_ARCHIVE_EXTRAS,
   LITFEST_ITEMS,
@@ -15,9 +15,10 @@ import {
 import { DataUnavailable } from '../components/DataUnavailable';
 import { GalleryStrip } from '../components/GalleryStrip';
 import { LitfestSectionCard } from '../components/LitfestSectionCard';
+import { MunShowcase } from '../components/MunShowcase';
 import '../components/LitfestScrapbook.css';
 
-export type EventCategory = 'online' | 'readers' | 'mini' | 'litfest';
+export type EventCategory = 'online' | 'readers' | 'mini' | 'litfest' | 'mun';
 
 interface EventsPageProps {
   activeCategory: EventCategory;
@@ -30,6 +31,7 @@ const CATEGORIES: { id: EventCategory; label: string; count: number }[] = [
   { id: 'readers', label: "Readers' Rendezvous", count: READERS_SESSIONS.length },
   { id: 'mini', label: 'Mini Events', count: 7 },
   { id: 'litfest', label: 'LITFEST', count: 8 },
+  { id: 'mun', label: 'MUN', count: 2 },
 ];
 
 export function EventsPage({ activeCategory, onCategoryChange, onPreviewImage }: EventsPageProps) {
@@ -1171,6 +1173,18 @@ export function EventsPage({ activeCategory, onCategoryChange, onPreviewImage }:
             )}
           </div>
         </div>
+      </section>
+
+      {/* ===========================
+          MUN (DEDICATED SECTION)
+          =========================== */}
+      <section
+        id="panel-mun"
+        role="tabpanel"
+        aria-labelledby="tab-mun"
+        hidden={activeCategory !== 'mun'}
+      >
+        <MunShowcase onPreviewImage={onPreviewImage} />
       </section>
     </>
   );
