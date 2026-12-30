@@ -1,0 +1,74 @@
+.scroll-stack {
+  position: relative;
+  width: 100%;
+  padding-bottom: 12vh;
+}
+
+.scroll-stack-item {
+  position: sticky;
+  top: 96px;
+  z-index: 1;
+  min-height: 520px;
+  margin-bottom: 18vh;
+}
+
+.scroll-stack-item:last-child {
+  margin-bottom: 4vh;
+}
+
+.scroll-stack-card {
+  --stack-scale: 1;
+  --stack-y: 0px;
+  --stack-brightness: 1;
+  height: 100%;
+  transform: scale(var(--stack-scale)) translateY(var(--stack-y));
+  filter: brightness(var(--stack-brightness));
+  transform-origin: top center;
+  transition:
+    transform 120ms linear,
+    filter 120ms linear;
+  will-change: transform, filter;
+}
+
+.scroll-stack-item:nth-child(1) {
+  z-index: 2;
+}
+
+.scroll-stack-item:nth-child(2) {
+  z-index: 3;
+}
+
+.scroll-stack-item:nth-child(3) {
+  z-index: 4;
+}
+
+.scroll-stack-item:nth-child(4) {
+  z-index: 5;
+}
+
+.scroll-stack-item:nth-child(5) {
+  z-index: 6;
+}
+
+@media (max-width: 767px) {
+  .scroll-stack-item {
+    top: 74px;
+    min-height: 0;
+    margin-bottom: 12vh;
+  }
+
+  .scroll-stack-card {
+    --stack-scale: 1;
+    --stack-y: 0px;
+    transform: scale(var(--stack-scale)) translateY(var(--stack-y));
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .scroll-stack-card {
+    transform: none;
+    filter: none;
+    transition: none;
+    will-change: auto;
+  }
+}

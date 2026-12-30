@@ -43,3 +43,6 @@ coverage/
 Thumbs.db
 Desktop.ini
 
+
+.output/
+.wrangler/
