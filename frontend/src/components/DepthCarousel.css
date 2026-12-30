@@ -1,0 +1,96 @@
+.depth-carousel {
+  position: relative;
+  width: 100%;
+  height: 500px;
+  overflow: hidden;
+  perspective: var(--depth-perspective, 1400px);
+  touch-action: pan-y;
+  user-select: none;
+  cursor: grab;
+}
+.depth-carousel:active { cursor: grabbing; }
+.depth-carousel-stage {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  transform-style: preserve-3d;
+}
+.depth-carousel-card {
+  position: absolute;
+  width: min(58%, 720px);
+  aspect-ratio: 16 / 10;
+  padding: 0;
+  border: 1px solid rgba(233, 221, 197, 0.38);
+  border-radius: 14px;
+  overflow: hidden;
+  background: #1b1213;
+  box-shadow: 0 30px 70px rgba(0, 0, 0, 0.62);
+  transform-style: preserve-3d;
+  transition: transform 650ms cubic-bezier(.22,.8,.22,1), opacity 450ms ease, filter 450ms ease;
+  cursor: pointer;
+}
+.depth-carousel-card img {
+  width: 100%;
+  height: 100%;
+  display: block;
+  object-fit: cover;
+  pointer-events: none;
+}
+.depth-carousel-controls {
+  position: absolute;
+  z-index: 300;
+  right: 18px;
+  bottom: 18px;
+  display: flex;
+  gap: 8px;
+}
+.depth-carousel-controls button {
+  width: 44px;
+  height: 44px;
+  display: grid;
+  place-items: center;
+  border-radius: 999px;
+  border: 1px solid rgba(233, 221, 197, 0.42);
+  background: rgba(21, 14, 14, 0.88);
+  color: #e9ddc5;
+  backdrop-filter: blur(8px);
+  cursor: pointer;
+}
+.depth-carousel-indicators {
+  position: absolute;
+  z-index: 300;
+  left: 18px;
+  bottom: 32px;
+  display: flex;
+  gap: 7px;
+  max-width: calc(100% - 130px);
+  overflow: hidden;
+}
+.depth-carousel-indicators button {
+  width: 7px;
+  height: 7px;
+  flex: 0 0 7px;
+  padding: 0;
+  border: 0;
+  border-radius: 999px;
+  background: rgba(233, 221, 197, 0.32);
+  cursor: pointer;
+}
+.depth-carousel-indicators button.is-active {
+  width: 24px;
+  background: #b79560;
+}
+@media (max-width: 900px) {
+  .depth-carousel { height: 420px; }
+  .depth-carousel-card { width: min(72%, 620px); }
+}
+@media (max-width: 620px) {
+  .depth-carousel { height: 330px; }
+  .depth-carousel-card { width: 82%; aspect-ratio: 4 / 3; }
+  .depth-carousel-controls { right: 10px; bottom: 10px; }
+  .depth-carousel-indicators { left: 10px; bottom: 24px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .depth-carousel-card { transition: none; }
+}

@@ -1,0 +1,148 @@
+/* ============================================================================
+   React Bits — SpecularButton CSS
+   Glass surface + WebGL specular rim light with proximity falloff
+   ============================================================================ */
+
+.rb-specular-btn {
+  --spec-radius: 18px;
+  --spec-tint: rgba(255, 255, 255, 0.04);
+  --spec-text: #f5f5f5;
+  --spec-line: #ffffff;
+  --spec-base: #525252;
+  --spec-blur: 14px;
+  --spec-angle: -35deg;
+
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border: none;
+  border-radius: var(--spec-radius);
+  background: transparent;
+  color: var(--spec-text);
+  font-family: var(--lc-font-body, 'DM Sans', 'Inter', system-ui, sans-serif);
+  font-weight: 500;
+  letter-spacing: 0.055em;
+  cursor: pointer;
+  isolation: isolate;
+  transform: translateZ(0);
+  transition:
+    transform 0.3s cubic-bezier(0.22, 1, 0.36, 1),
+    box-shadow 0.35s ease,
+    filter 0.25s ease;
+  box-shadow:
+    0 12px 32px -12px rgba(2, 12, 24, 0.7),
+    0 0 24px -10px rgba(45, 212, 191, 0.22);
+}
+
+.rb-specular-sm {
+  padding: 10px 20px;
+  font-size: 0.8rem;
+  gap: 8px;
+}
+
+.rb-specular-md {
+  padding: 12px 26px;
+  font-size: 0.85rem;
+  gap: 9px;
+}
+
+.rb-specular-lg {
+  padding: 15px 34px;
+  font-size: 0.92rem;
+  gap: 10px;
+}
+
+.rb-specular-glass {
+  position: absolute;
+  inset: 0;
+  border-radius: var(--spec-radius);
+  background:
+    linear-gradient(135deg, rgba(255, 255, 255, 0.08) 0%, var(--spec-tint) 50%, rgba(14, 116, 144, 0.08) 100%),
+    rgba(6, 28, 42, 0.36);
+  backdrop-filter: blur(var(--spec-blur)) saturate(1.35);
+  -webkit-backdrop-filter: blur(var(--spec-blur)) saturate(1.35);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  pointer-events: none;
+  z-index: 0;
+  transition: background-color 0.3s ease, border-color 0.3s ease;
+}
+
+.rb-specular-canvas {
+  position: absolute;
+  inset: -4px;
+  width: calc(100% + 8px);
+  height: calc(100% + 8px);
+  pointer-events: none;
+  z-index: 1;
+}
+
+.rb-specular-label {
+  position: relative;
+  z-index: 2;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  color: var(--spec-text);
+  text-shadow: 0 1px 10px rgba(2, 12, 24, 0.45);
+  white-space: nowrap;
+}
+
+.rb-specular-btn.fallback-css::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  border-radius: var(--spec-radius);
+  padding: 1.2px;
+  background: conic-gradient(
+    from var(--spec-angle),
+    var(--spec-base) 0deg,
+    var(--spec-line) 24deg,
+    var(--spec-base) 68deg,
+    var(--spec-base) 180deg,
+    rgba(255, 255, 255, 0.55) 204deg,
+    var(--spec-base) 248deg,
+    var(--spec-base) 360deg
+  );
+  -webkit-mask:
+    linear-gradient(#fff 0 0) content-box,
+    linear-gradient(#fff 0 0);
+  -webkit-mask-composite: xor;
+  mask-composite: exclude;
+  pointer-events: none;
+  z-index: 1;
+}
+
+.rb-specular-btn:hover:not(:disabled) {
+  transform: translateY(-2px);
+  box-shadow:
+    0 18px 42px -12px rgba(2, 12, 24, 0.8),
+    0 0 32px -6px rgba(103, 232, 249, 0.28);
+}
+
+.rb-specular-btn:hover:not(:disabled) .rb-specular-glass {
+  background:
+    linear-gradient(135deg, rgba(255, 255, 255, 0.13) 0%, rgba(103, 232, 249, 0.08) 55%, rgba(13, 148, 136, 0.14) 100%),
+    rgba(8, 36, 54, 0.48);
+}
+
+.rb-specular-btn:active:not(:disabled) {
+  transform: translateY(0) scale(0.985);
+}
+
+.rb-specular-btn:focus-visible {
+  outline: 2px solid #67e8f9;
+  outline-offset: 3px;
+}
+
+.rb-specular-btn:disabled {
+  opacity: 0.48;
+  cursor: not-allowed;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .rb-specular-btn {
+    transition: none;
+  }
+}

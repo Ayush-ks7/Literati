@@ -1,0 +1,19 @@
+/* Official Literati Club application shell styles */
+.literati-shell {
+  width: 100%;
+  min-height: 100vh;
+  position: relative;
+  overflow-x: clip;
+  background-color: #05202a;
+}
+
+.route-loading {
+  display: grid;
+  min-height: 100vh;
+  place-items: center;
+  background: radial-gradient(circle at 50% 45%, #0a3b46 0%, #05202a 70%);
+  color: #ecfeff;
+  font-family: 'Cormorant Garamond', Georgia, serif;
+  font-size: 1.25rem;
+  letter-spacing: 0.14em;
+}

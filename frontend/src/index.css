@@ -1,0 +1,85 @@
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+:root {
+  --color-teal: #178f83;
+  --color-teal-bright: #30cbbb;
+  --color-cyan: #30cbbb;
+  --color-cyan-soft: #8be9e2;
+  --color-blue-deep: #073342;
+  --color-ink-deep: #05202a;
+  --color-pearl: #e4f7f6;
+  --color-white: #ffffff;
+
+  /* Keep legacy variable aliases mapped to the upgraded literary palette */
+  --color-burgundy: #0f8792;
+  --color-ink: #073342;
+  --color-parchment: #e4f7f6;
+  --color-gold: #70e4d3;
+  --color-sage: #147c75;
+
+  --font-display: 'Cormorant Garamond', 'Playfair Display', Georgia, serif;
+  --font-serif: 'Playfair Display', 'Cormorant Garamond', Georgia, serif;
+  --font-sans: 'DM Sans', 'Inter', system-ui, -apple-system, sans-serif;
+  --font-script: 'Caveat', 'Cormorant Garamond', cursive;
+}
+
+html {
+  scroll-behavior: smooth;
+  color-scheme: dark;
+}
+
+html, body {
+  width: 100%;
+  min-height: 100%;
+  margin: 0;
+  padding: 0;
+  overflow-x: clip;
+  overflow-y: auto;
+  background-color: var(--color-ink-deep);
+  color: var(--color-parchment);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Subtle custom scrollbar matching deep-blue/teal literary palette */
+::-webkit-scrollbar {
+  width: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #073342;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(48, 203, 187, 0.42);
+  border-radius: 999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(139, 233, 226, 0.72);
+}
+
+#root {
+  width: 100%;
+  min-height: 100vh;
+  margin: 0;
+  padding: 0;
+  position: relative;
+  overflow-x: clip;
+  display: flex;
+  flex-direction: column;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

@@ -1,0 +1,262 @@
+/* ============================================================================
+   React Bits — DriftWall 3D Perspective Gallery CSS
+   Smooth endless vertical columns with deep teal/blue overlay & lift on hover
+   ============================================================================ */
+
+.rb-driftwall {
+  --dw-perspective: 1200px;
+  --dw-tilt: 16deg;
+  --dw-turn: -14deg;
+  --dw-depth: -120px;
+  --dw-tile-w: 200px;
+  --dw-tile-h: 132px;
+  --dw-gap: 18px;
+  --dw-radius: 14px;
+  --dw-lift: 64px;
+  --dw-dim: 0.55;
+  --dw-fade: 0.6;
+  --dw-overlay: rgba(6, 28, 40, 0.58);
+  --dw-gray: 0;
+
+  position: relative;
+  width: 100%;
+  height: clamp(460px, 68vh, 660px);
+  overflow: hidden;
+  border-radius: 24px;
+  border: 1px solid rgba(103, 232, 249, 0.14);
+  background:
+    radial-gradient(ellipse at 50% 42%, rgba(20, 184, 166, 0.14) 0%, rgba(7, 29, 43, 0.92) 60%, #04131d 100%);
+  box-shadow:
+    0 32px 80px -24px rgba(1, 8, 16, 0.85),
+    inset 0 1px 0 rgba(255, 255, 255, 0.08);
+  isolation: isolate;
+}
+
+.rb-driftwall-viewport {
+  position: absolute;
+  inset: -12%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  perspective: var(--dw-perspective);
+  overflow: visible;
+}
+
+.rb-driftwall-plane {
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+  gap: var(--dw-gap);
+  transform-style: preserve-3d;
+  transform:
+    translateZ(var(--dw-depth))
+    rotateX(calc(var(--dw-tilt) + var(--dw-px, 0deg)))
+    rotateY(calc(var(--dw-turn) + var(--dw-py, 0deg)))
+    scale(1.04);
+  transition: transform 0.25s ease-out;
+  will-change: transform;
+}
+
+.rb-driftwall-col {
+  width: var(--dw-tile-w);
+  flex: 0 0 var(--dw-tile-w);
+  transform-style: preserve-3d;
+}
+
+.rb-driftwall-track {
+  display: flex;
+  flex-direction: column;
+  gap: var(--dw-gap);
+  transform-style: preserve-3d;
+  will-change: transform;
+}
+
+.rb-driftwall-track.is-up {
+  animation: dwScrollUp linear infinite;
+}
+
+.rb-driftwall-track.is-down {
+  animation: dwScrollDown linear infinite;
+}
+
+.rb-driftwall.pause-on-hover:hover .rb-driftwall-track {
+  animation-play-state: paused;
+}
+
+.rb-driftwall.is-reduced .rb-driftwall-track {
+  animation: none;
+}
+
+@keyframes dwScrollUp {
+  0% {
+    transform: translate3d(0, 0, 0);
+  }
+  100% {
+    transform: translate3d(0, -50%, 0);
+  }
+}
+
+@keyframes dwScrollDown {
+  0% {
+    transform: translate3d(0, -50%, 0);
+  }
+  100% {
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+.rb-driftwall-tile {
+  position: relative;
+  margin: 0;
+  width: var(--dw-tile-w);
+  height: var(--dw-tile-h);
+  flex: 0 0 var(--dw-tile-h);
+  border-radius: var(--dw-radius);
+  overflow: hidden;
+  background: #071e2b;
+  transform-style: preserve-3d;
+  transform: translateZ(0) scale(1);
+  box-shadow:
+    0 14px 32px -12px rgba(0, 6, 14, 0.72),
+    0 1px 0 rgba(255, 255, 255, 0.08) inset;
+  transition:
+    transform 0.45s cubic-bezier(0.22, 1, 0.36, 1),
+    box-shadow 0.45s ease,
+    z-index 0s;
+  cursor: pointer;
+  z-index: 1;
+}
+
+.rb-driftwall-tile img {
+  width: 100%;
+  height: 100%;
+  display: block;
+  object-fit: cover;
+  object-position: center 35%;
+  filter: grayscale(var(--dw-gray)) brightness(calc(1 - var(--dw-dim) * 0.45)) saturate(0.88);
+  transition:
+    filter 0.45s ease,
+    transform 0.65s cubic-bezier(0.22, 1, 0.36, 1);
+  user-select: none;
+}
+
+.rb-driftwall-veil {
+  position: absolute;
+  inset: 0;
+  background: var(--dw-overlay);
+  opacity: var(--dw-dim);
+  pointer-events: none;
+  transition: opacity 0.4s ease;
+}
+
+.rb-driftwall-rim {
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  border: 1px solid rgba(165, 243, 252, 0.14);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.16);
+  pointer-events: none;
+  transition: border-color 0.35s ease, box-shadow 0.35s ease;
+}
+
+.rb-driftwall-tile:hover,
+.rb-driftwall-tile:focus-visible {
+  transform: translateZ(var(--dw-lift)) scale(1.08);
+  box-shadow:
+    0 26px 56px -14px rgba(0, 8, 18, 0.9),
+    0 0 28px -4px rgba(34, 211, 238, 0.34);
+  z-index: 30;
+  outline: none;
+}
+
+.rb-driftwall-tile:hover img,
+.rb-driftwall-tile:focus-visible img {
+  filter: grayscale(0) brightness(1.06) saturate(1.08);
+  transform: scale(1.04);
+}
+
+.rb-driftwall-tile:hover .rb-driftwall-veil,
+.rb-driftwall-tile:focus-visible .rb-driftwall-veil {
+  opacity: 0;
+}
+
+.rb-driftwall-tile:hover .rb-driftwall-rim,
+.rb-driftwall-tile:focus-visible .rb-driftwall-rim {
+  border-color: rgba(165, 243, 252, 0.72);
+  box-shadow: inset 0 0 18px rgba(103, 232, 249, 0.2);
+}
+
+/* Smooth edge fade layers */
+.rb-driftwall-fade-top,
+.rb-driftwall-fade-bottom {
+  position: absolute;
+  left: 0;
+  right: 0;
+  height: 22%;
+  pointer-events: none;
+  z-index: 5;
+}
+
+.rb-driftwall-fade-top {
+  top: 0;
+  background: linear-gradient(
+    to bottom,
+    rgba(4, 19, 29, calc(0.5 + var(--dw-fade) * 0.5)) 0%,
+    rgba(4, 19, 29, 0) 100%
+  );
+}
+
+.rb-driftwall-fade-bottom {
+  bottom: 0;
+  background: linear-gradient(
+    to top,
+    rgba(4, 19, 29, calc(0.5 + var(--dw-fade) * 0.5)) 0%,
+    rgba(4, 19, 29, 0) 100%
+  );
+}
+
+.rb-driftwall-fade-sides {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  z-index: 5;
+  background: linear-gradient(
+    to right,
+    rgba(4, 19, 29, calc(0.45 + var(--dw-fade) * 0.48)) 0%,
+    rgba(4, 19, 29, 0) 18%,
+    rgba(4, 19, 29, 0) 82%,
+    rgba(4, 19, 29, calc(0.45 + var(--dw-fade) * 0.48)) 100%
+  );
+}
+
+@media (max-width: 780px) {
+  .rb-driftwall {
+    height: clamp(380px, 56vh, 480px);
+    border-radius: 18px;
+  }
+
+  .rb-driftwall-plane {
+    transform:
+      translateZ(-80px)
+      rotateX(12deg)
+      rotateY(-10deg)
+      scale(1.06);
+  }
+}
+
+@media (max-width: 520px) {
+  .rb-driftwall {
+    height: 360px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .rb-driftwall-track {
+    animation: none !important;
+  }
+
+  .rb-driftwall-tile,
+  .rb-driftwall-tile img {
+    transition: none;
+  }
+}
