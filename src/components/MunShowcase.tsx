@@ -20,26 +20,18 @@ interface MunShowcaseProps {
 }
 
 const FLOATING_FLAGS = [
-  { name: 'India', code: 'in', top: '5%', left: '1.2%', delay: '0s' },
-  { name: 'USA', code: 'us', top: '9%', right: '1.2%', delay: '0.5s' },
-  { name: 'UK', code: 'gb', top: '16%', left: '1.5%', delay: '1.1s' },
-  { name: 'France', code: 'fr', top: '21%', right: '1.5%', delay: '1.7s' },
-  { name: 'Germany', code: 'de', top: '28%', left: '1.2%', delay: '0.4s' },
-  { name: 'Japan', code: 'jp', top: '34%', right: '1.2%', delay: '2.0s' },
-  { name: 'Italy', code: 'it', top: '41%', left: '1.5%', delay: '1.4s' },
-  { name: 'Canada', code: 'ca', top: '47%', right: '1.5%', delay: '0.8s' },
-  { name: 'Australia', code: 'au', top: '54%', left: '1.2%', delay: '2.3s' },
-  { name: 'Brazil', code: 'br', top: '60%', right: '1.2%', delay: '1.0s' },
-  { name: 'South Korea', code: 'kr', top: '67%', left: '1.5%', delay: '1.8s' },
-  { name: 'Singapore', code: 'sg', top: '73%', right: '1.5%', delay: '0.3s' },
-  { name: 'Switzerland', code: 'ch', top: '80%', left: '1.2%', delay: '2.5s' },
-  { name: 'Spain', code: 'es', top: '86%', right: '1.2%', delay: '1.3s' },
-  { name: 'Netherlands', code: 'nl', top: '12%', left: '3.4%', delay: '2.7s' },
-  { name: 'Sweden', code: 'se', top: '25%', right: '3.4%', delay: '0.7s' },
-  { name: 'UAE', code: 'ae', top: '45%', left: '3.4%', delay: '1.6s' },
-  { name: 'South Africa', code: 'za', top: '64%', right: '3.4%', delay: '2.1s' },
-  { name: 'Mexico', code: 'mx', top: '77%', left: '3.4%', delay: '0.6s' },
-  { name: 'Indonesia', code: 'id', top: '92%', right: '3.4%', delay: '1.5s' },
+  { name: 'India', code: 'in', top: '6%', left: '1%', delay: '0s' },
+  { name: 'USA', code: 'us', top: '14%', right: '1%', delay: '0.6s' },
+  { name: 'UK', code: 'gb', top: '23%', left: '1%', delay: '1.2s' },
+  { name: 'France', code: 'fr', top: '31%', right: '1%', delay: '1.8s' },
+  { name: 'Germany', code: 'de', top: '40%', left: '1%', delay: '0.4s' },
+  { name: 'Japan', code: 'jp', top: '48%', right: '1%', delay: '2.1s' },
+  { name: 'Italy', code: 'it', top: '57%', left: '1%', delay: '1.5s' },
+  { name: 'Canada', code: 'ca', top: '65%', right: '1%', delay: '0.9s' },
+  { name: 'Australia', code: 'au', top: '74%', left: '1%', delay: '2.4s' },
+  { name: 'Brazil', code: 'br', top: '82%', right: '1%', delay: '1.1s' },
+  { name: 'South Korea', code: 'kr', top: '89%', left: '1%', delay: '1.9s' },
+  { name: 'Switzerland', code: 'ch', top: '94%', right: '1%', delay: '2.6s' },
 ];
 
 const FLOW_STEPS = [
@@ -148,7 +140,7 @@ const MUN_STYLES = `
   animation: munFloatFlag 4.2s ease-in-out infinite;
 }
 
-@media (max-width: 1100px) {
+@media (max-width: 1280px) {
   .mun-flags-bg {
     display: none;
   }
@@ -157,9 +149,9 @@ const MUN_STYLES = `
 .mun-container {
   position: relative;
   z-index: 1;
-  max-inline-size: 1460px;
+  max-inline-size: 1320px;
   margin-inline: auto;
-  padding-inline: clamp(1rem, 2.5vw, 2rem);
+  padding-inline: clamp(1rem, 5vw, 4.5rem);
   display: grid;
   gap: clamp(3.5rem, 6vw, 5.25rem);
 }
@@ -385,6 +377,7 @@ const MUN_STYLES = `
   display: grid;
   gap: 0.55rem;
   align-content: start;
+  transition: transform 0.22s ease, box-shadow 0.22s ease, border-top-color 0.22s ease;
 }
 
 .mun-paper:nth-child(odd) {
@@ -393,6 +386,12 @@ const MUN_STYLES = `
 
 .mun-paper:nth-child(even) {
   transform: rotate(1deg);
+}
+
+.mun-paper:hover {
+  transform: rotate(0deg) translateY(-6px) scale(1.015);
+  box-shadow: 0 16px 30px rgba(0, 0, 0, 0.42);
+  border-top-color: #e5c158;
 }
 
 .mun-paper h4 {
@@ -571,10 +570,15 @@ export function MunShowcase({ onPreviewImage }: MunShowcaseProps) {
             <img
               src={`https://flagcdn.com/w80/${item.code}.png`}
               alt={`${item.name} flag`}
-              width={56}
-              height={36}
               loading="lazy"
-              style={{ display: 'block', borderRadius: '3px', objectFit: 'cover' }}
+              style={{
+                display: 'block',
+                width: 'clamp(34px, 2.8vw, 48px)',
+                height: 'auto',
+                aspectRatio: '14 / 9',
+                borderRadius: '3px',
+                objectFit: 'cover',
+              }}
             />
           </span>
         ))}
